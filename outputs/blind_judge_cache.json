@@ -1,0 +1,811 @@
+{
+  "71805aa5ef474fd2": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A has much better beat alignment (BAS 0.663 vs 0.464, Hit@100ms 68% vs 32%), higher sharpness (6.68 vs 5.97), and far less foot sliding (14.5 vs 49.8 cm/s), while B's slightly lower jerk (328.7 vs 343.6) does not offset those gaps."
+  },
+  "386747c3dada9c20": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B clearly satisfies the sharp/on-beat brief with far higher beat alignment (BAS 0.663 vs 0.464, Hit@100ms 68% vs 32%), crisper sharpness (6.68 vs 5.97), and much cleaner ground contact (14.5 vs 49.8 cm/s foot sliding) at comparable transition jerk, while A's early -28.6 ms drift and heavy sliding undercut both the rhythmic and physical-quality criteria."
+  },
+  "7856f76d7fd821b8": {},
+  "821083836a9aa430": {},
+  "cc5f95d204536072": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A has higher BAS (0.636 vs 0.602) and Hit@100ms (64.3% vs 53.6%), a consistent Lock genre, and much lower foot sliding (14.3 vs 47.2 cm/s) and transition jerk (377.6 vs 503.1), while B's slightly higher sharpness and near-zero offset do not offset its weaker hit rate and physical plausibility."
+  },
+  "b7889e8d6dd1e8a2": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "B has higher BAS and Hit@100ms (64.3% vs 53.6%), comparable sharpness, consistent Lock funk vocabulary, and far lower foot sliding and jerk, outweighing A's slightly better offset and sharpness."
+  },
+  "3e3c07e102941fba": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A stays genre-consistent with the Middle Hip-hop track, lands clearly behind the beat (+58.5 ms) with soft sharpness (5.88) and far lower transition jerk (317), matching a laid-back late-night pocket, while Candidate B's waack phrasing is stylistically off-brief, nearly dead-on the beat (+10.5 ms) and much crisper (sharpness 9.00, jerk 570.5)."
+  },
+  "ce0a927abd418e9e": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B's Middle/LA Hip-hop genres, lower sharpness, higher bounce, behind-the-beat offset, better BAS and much lower transition jerk fit a laid-back groove better than A's sharp Waack, despite B's higher foot sliding."
+  },
+  "7f0df1214b0cf616": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 1,
+    "reason": "A's low speed (0.12 m/s), low sharpness, wide spread, low jerk (35.6) and minimal foot sliding (3.2 cm/s) fit a graceful, floating lyrical flow, while B's high sharpness (7.43), high jerk (436.6) and heavy foot sliding (53.5 cm/s) contradict the style despite its better beat alignment."
+  },
+  "ba693da4adc3c411": {},
+  "7cbfacfb7f3976be": {
+    "winner": "A",
+    "style_rating_A": 5,
+    "style_rating_B": 2,
+    "reason": "Candidate A delivers true Krump vocabulary with explosive sharpness (10.36), higher speed and dead-on beat offset (+1.9ms), while B's laid-back Lock/Middle Hip-hop phrases, soft sharpness (6.86) and -30ms pocket lag contradict the requested aggressive impact despite its marginally higher BAS and smoother transitions."
+  },
+  "c68a227fc51c3f8a": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B uses Krump and Break phrases and has higher speed (1.31 vs 0.87 m/s), sharpness (10.36 vs 6.86), bounce and spread, and its near-zero beat offset (+1.9 ms) and lower foot sliding (23.8 vs 45.0 cm/s) fit an explosive, heavy-impact brief. Its higher transition jerk and slightly lower BAS and Hit@100ms are outweighed by A's mellow Hip-hop/Lock content and low energy."
+  },
+  "01f0b308c5854e3f": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 2,
+    "reason": "Candidate A has much better beat alignment (BAS 0.631 vs 0.435, Hit@100ms 60.7% vs 32.1%) with near-zero offset, plus lower transition jerk and foot sliding and more bounce suited to club house footwork, while B's Waack genre, early timing (-52ms) and higher jerk and sliding outweigh its slightly higher speed and sharpness."
+  },
+  "b898ab9d2bba2eae": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "Candidate B is a House-genre match with much better beat alignment (BAS 0.631, Hit@100ms 60.7%, offset +0.2 ms), more bounce, and cleaner motion (lower jerk and foot sliding), while Candidate A is Waack with weak beat alignment, a -52 ms offset, and higher jerk and sliding, despite slightly higher speed and sharpness."
+  },
+  "6c8c2eef692bf11e": {
+    "winner": "A",
+    "style_rating_A": 5,
+    "style_rating_B": 2,
+    "reason": "Candidate A's all-Waack phrasing delivers exactly the dramatic theatrical anime-idol arm work requested, with wide arm spread (0.81 m), high sharpness (6.18) and near-dead-on timing (BAS 0.687, offset -8.3 ms), whereas Candidate B's hip-hop genres, softer sharpness (4.76) and weak beat lock (BAS 0.500, 45.5% hit rate) miss both the style and the rhythm despite marginally smoother transitions."
+  },
+  "d9b6b4fadd279cdf": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B's all-Waack phrases, wider arm spread (0.81 vs 0.56 m), higher sharpness and much better beat alignment fit dramatic theatrical arm work, outweighing its higher transition jerk."
+  },
+  "684b3704fad4be31": {},
+  "e6d73511a01da404": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B has higher speed, bounce, beat-hit rate and a street-oriented Break/LA Hip-hop mix that fits 'energetic street swagger', outweighing its higher transition jerk, while A is slower, less bouncy and mostly Waack."
+  },
+  "1850dbe7b13b046f": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 2,
+    "reason": "Candidate A has low sharpness (2.07), low transition jerk (35.6 vs 567.8 m/s^3) and low foot sliding (3.4 vs 38.1 cm/s), which fit \"sleek smooth\" waves, while Candidate B's slightly better beat metrics (BAS 0.325, Hit@100ms 20.0%) come with choppy, high-sharpness Waack motion and heavy sliding that contradict the style and physical plausibility."
+  },
+  "431aa5ca02e7fb37": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A has dead-on beat offset (+2.4ms), higher BAS and higher sharpness with Pop/Lock hits and less foot sliding, while B is laid-back (+30ms) and less sharp."
+  },
+  "d1f073925199c14e": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 1,
+    "reason": "Candidate A's low speed (0.10 m/s), low sharpness (1.94), small jerk (28.2 m/s^3) and minimal foot sliding (3.0 cm/s) match a slow, dreamy, floating style, while Candidate B's Waack motion is fast and sharp (0.85 m/s, sharpness 8.91) with high jerk (555.3 m/s^3) and heavy foot sliding (45.0 cm/s), despite its better beat alignment."
+  },
+  "13cc7f4caefc511b": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B's low sharpness (2.07), low transition jerk (35.6) and minimal foot sliding (3.4 cm/s) fit \"sleek smooth stage waves\", while A's high sharpness (9.17), jerk (567.8) and foot sliding (38.1) are choppy and implausible, which outweighs its slightly better beat alignment."
+  },
+  "d9e2316184fde1c0": {},
+  "1a912b3588b7f47c": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "Candidate B nails the 'sharper on the beat' brief far better—near dead-on timing (+2.4 ms vs +30.2 ms), higher sharpness (9.37 vs 8.01), and lower foot sliding (31.4 vs 42.1 cm/s)—and its somewhat higher transition jerk is outweighed by those gains in crispness and cleanliness."
+  },
+  "9c8eef8951a5e114": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A fits a laid-back late-night groove better: its +58.5 ms behind-the-beat offset, lower speed and sharpness, and hip-hop-only phrases suit the style, and it has much lower transition jerk (317 vs 791) and less foot sliding (56.6 vs 83.0 cm/s). Candidate B's sharper, faster motion and its mix of unrelated genres (Krump, Lock, Break) work against a relaxed feel despite its slightly higher Hit@100ms."
+  },
+  "425ff0261451c7d8": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A delivers far tighter rhythmic accuracy (BAS 0.663, Hit@100ms 68% vs 0.422/36%) with cleaner transitions (jerk 343.6 vs 790.8) and much lower foot sliding (14.5 vs 83.0 cm/s), so its slightly lower raw sharpness still reads as sharper and more on-the-beat than B's chaotic, poorly-synced mix."
+  },
+  "315311c23b05aea9": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 1,
+    "reason": "A is smooth, low-sharpness, and clean (jerk 35.6, minimal foot sliding), matching graceful lyrical flow, while B's mix of Krump/Lock/Break genres with extreme jerk and 83 cm/s foot sliding is the opposite of graceful despite better beat alignment."
+  },
+  "0d6555c6192c83b3": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 1,
+    "reason": "A stays within hip-hop genres with lower sharpness, better BAS, near-zero beat offset, and much lower jerk and foot sliding, whereas B is a chaotic mix of genres that lands ahead of the beat with high jerk, the opposite of lazy."
+  },
+  "f0243f591bc3b0e6": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A stays in Krump almost the whole phrase with dead-on timing (+1.9ms, BAS 0.483, 42.9% Hit@100ms) and delivers the explosive heavy-impact read through markedly higher sharpness (10.36) and speed, while keeping foot sliding far cleaner (23.8 vs 83.0 cm/s); Candidate B's diffuse genre mix, weaker beat lock, and heavier sliding undercut the requested aggressive style despite its smoother transitions."
+  },
+  "567cd21030bef33e": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A keeps every phrase in Lock and lands the beat far more reliably (BAS 0.636, Hit@100ms 64.3%, +30.7ms offset) with crisp sharpness 7.57 and clean motion (jerk 377.6, foot sliding 14.3 cm/s), while B's genre-mismatched grab bag misses the beat (BAS 0.361, 28.6%) despite high kinematic diversity and suffers heavy sliding and jerk."
+  },
+  "44007e4cc13e84dc": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B has much better beat alignment (BAS 0.663 vs 0.422, Hit@100ms 68% vs 36%) with far lower transition jerk and foot sliding, which outweighs A's slightly higher sharpness (8.09 vs 6.68) for a 'sharper on the beat' request."
+  },
+  "04db94dd14052f19": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B hits the beat far more reliably (BAS 0.636 vs 0.361, Hit@100ms 64.3% vs 28.6%) with comparable sharpness, all in the Lock genre that suits the track, and it has much lower transition jerk and foot sliding, whereas A's genre-hopping phrases and high sliding (83 cm/s) undermine crisp funky hits."
+  },
+  "8078639aa40bcf4d": {
+    "winner": "B",
+    "style_rating_A": 1,
+    "style_rating_B": 4,
+    "reason": "B's slow, smooth motion (0.12 m/s, low sharpness, minimal jerk and foot sliding, wide spread) with a consistent jazz style suits a graceful floating lyrical flow, while A's hard-hitting genre mix (Krump, Lock, Break) with very high jerk and foot sliding is the opposite of lyrical, despite its better beat alignment."
+  },
+  "ee00468bbe8721c0": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 5,
+    "reason": "Candidate B stays in Krump-adjacent vocabulary with near-dead-on beat alignment (BAS 0.483, +1.9ms offset) and delivers the explosive, heavy-impact read the instruction asks for through higher sharpness (10.36) and speed (1.31 m/s) plus far cleaner grounding (23.8 cm/s foot slide), while A's mixed-genre phrasing, low BAS (0.351) and heavy sliding undercut both rhythm and style."
+  },
+  "ab2e064b30d18d0d": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B keeps a laid-back pocket only slightly off the beat (+3.2ms vs A's rushed -61.6ms), with softer sharpness (6.86 vs 8.09), lower transition jerk (365.9 vs 790.8) and less foot sliding, and stays within LA/Middle hip-hop vocabulary that suits a lazy hip-hop brief, whereas A is crisp-edged, jittery and stylistically scattered."
+  },
+  "85611a00a44b4948": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A is better aligned to the beat (BAS 0.631 vs 0.439, Hit@100ms 60.7% vs 39.3%), stays in genre-appropriate House, and has far lower transition jerk (301.7 vs 790.8) and foot sliding (33.0 vs 83.0 cm/s), while B's higher speed and sharpness come with a mix of unrelated genres and sloppy transitions."
+  },
+  "97849ed158130360": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B's softer sharpness (5.88), slower speed (0.90 m/s), behind-beat pocket, and far cleaner motion (jerk 317, slide 56.6 cm/s) fit the laid-back late-night groove and its repeated Middle/L.A. Hip-hop phrasing, while A's crisper, genre-hopping, sliding-heavy motion reads sharp rather than relaxed."
+  },
+  "a4174f9613aed01c": {
+    "winner": "A",
+    "style_rating_A": 5,
+    "style_rating_B": 2,
+    "reason": "Candidate A stays on-genre with pure Waack phrases, delivering dramatically theatrical arm work with strong beat alignment (BAS 0.687, -8.3 ms offset) and far cleaner motion quality (322 vs 791 m/s³ jerk, 37 vs 83 cm/s foot sliding), while B's scattered genre mix breaks the theatrical idol aesthetic and lands weakly off-beat."
+  },
+  "49bc31da25c2b996": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A has better beat alignment (BAS 0.536 vs 0.376, Hit@100ms 45.5% vs 33.3%), a near-zero offset (+2.4 ms vs -61.6 ms), higher sharpness (9.37 vs 8.09), and cleaner motion (less jerk and foot sliding of 31.4 vs 83.0 cm/s)."
+  },
+  "1230abed46be43d5": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A stays in-genre Street Jazz with near-silky transitions (jerk 35.6 m/s^3), negligible foot slide (3.4 cm/s) and low sharpness (2.07) that fits \"sleek smooth\" waves, while B's erratic genre mix, extreme sharpness (8.09), heavy skating (83 cm/s) and violent transition jerk (790.8 m/s^3) break both the style brief and physical plausibility, outweighing B's slightly better beat alignment."
+  },
+  "44f0a2c0afce0426": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "Candidate B's all-Waack phrases (an arm-centric genre) with a wider spread (0.81 m vs 0.64 m), stronger beat alignment (BAS 0.687 vs 0.473, Hit@100ms 72.7% vs 40.9%), and much lower transition jerk and foot sliding fit dramatic theatrical arm work better than Candidate A's jumble of unrelated genres (Break, Krump, Lock) with poor alignment and implausible motion."
+  },
+  "efdba76e073dd538": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A's Break/LA Hip-hop palette, higher speed (1.34 m/s) and sharper accents (9.62) deliver the requested energetic street swagger with cleaner, more plausible motion (41.7 vs 83.0 cm/s foot sliding), while B's better beat alignment is offset by off-style ballet/house phrases and heavier sliding."
+  },
+  "a149e1d617522724": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B has far better beat alignment (BAS 0.63, Hit@100ms 60.7%, ~0 ms offset), much lower jerk and foot sliding, and consistent House phrases suited to club footwork, while A is faster but off-beat, genre-scattered and slides heavily."
+  },
+  "e88857387acc4694": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B lands essentially dead-on the beat (+2.4 ms offset, BAS 0.536, Hit@100ms 45.5%) while also delivering the higher sharpness (9.37) the 'sharper on the beat' brief demands, with cleaner motion quality (jerk 637.7, foot sliding 31.4 cm/s), whereas A sits 61.6 ms behind the beat with weak alignment (BAS 0.376) despite its broader genre diversity."
+  },
+  "cfdfc87d6a7a89b5": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A lands closer to the beat (BAS 0.437 vs 0.312, Hit@100ms 34.5% vs 27.6%) with a near-neutral +17ms pocket, lower transition jerk (790.8 vs 899.4) and full clip diversity whose Break/Krump/Lock/Hip-hop mix reads as street swagger, while B's marginally higher sharpness is undercut by a late -28.7ms drift, choppier transitions, and a repetitive Break/LA Hip-hop loop (diversity 0.29) despite cleaner foot contact."
+  },
+  "92772685bc00bf9b": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 1,
+    "reason": "Candidate A's low speed (0.10 m/s), low sharpness (1.94), low jerk (28.2) and minimal foot sliding (3.0 cm/s) fit a slow, floating style despite weak beat alignment, while Candidate B's fast, sharp, genre-hopping motion (Krump, Lock, Break) with very high jerk (790.8) and foot sliding (83.0 cm/s) contradicts a dreamy ballet feel and is physically implausible."
+  },
+  "69a0a89773e83821": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B's smooth low-sharpness (2.07), minimal transition jerk and near-zero foot sliding with consistent Street Jazz phrasing fit the sleek-wave brief, whereas A's genre-hopping, high sharpness and 83 cm/s foot slide break smoothness and physical plausibility despite its better beat alignment."
+  },
+  "8745f16285d0c536": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B's extremely low speed, soft sharpness (1.94), minimal bounce, near-zero foot sliding (3.0 cm/s) and low transition jerk realize the slow, dreamy, floating quality far better, whereas A's fast 1.11 m/s pace, sharpness 8.09, 790.8 m/s³ jerk and 83 cm/s sliding read as busy and physically unclean despite its stronger (still mid) beat alignment."
+  },
+  "fe729ae7240dfc33": {
+    "winner": "Tie",
+    "style_rating_A": 3,
+    "style_rating_B": 3,
+    "reason": "The two candidates are nearly identical on every metric (BAS 0.398 vs 0.395, Hit@100ms 30% each, offset +58.5 vs +56.6 ms, matching sharpness and spread), and both sit behind the beat by more than the +15 to +35 ms pocket, while B's slightly lower transition jerk is offset by its slightly higher foot sliding."
+  },
+  "d72173d9893fbc16": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 3,
+    "reason": "Both read as too late and too sharp for a laid-back groove, but A edges B with a marginally tighter pocket offset (+56.6ms vs +58.5ms) and cleaner motion quality (lower transition jerk and foot sliding)."
+  },
+  "a6f8905ce08f85e0": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 3,
+    "reason": "A has better beat alignment (BAS 0.483, near-zero +1.9ms offset versus B's laggy +47.3ms), lower transition jerk and foot sliding, higher bounce for heavy impact, and greater clip diversity, while B's slightly higher Hit@100ms (46.4% vs 42.9%) and speed are marginal gains."
+  },
+  "eab630defc92d617": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A's low sharpness (2.44), slow sustained speed (0.12 m/s), minimal transition jerk (35.6) and near-zero foot sliding (3.2 cm/s) read as the requested graceful, floating, legato flow, whereas B's high sharpness (8.98), very high jerk (490.4) and 29.5 cm/s sliding make it snapped and physically unstable despite its stronger beat alignment."
+  },
+  "45238d0d8a50e196": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Although B sits closer to the desired lazy pocket (+29.6ms vs +3.2ms) and is marginally smoother, A executes actual LA/Middle hip-hop phrases with clearly stronger rhythm (BAS 0.449 vs 0.370, Hit@100ms 33.3% vs 24.2%), better clip diversity, and only marginally worse sliding, making it the more complete match for a lazy LA hip-hop brief."
+  },
+  "60ce005905795e08": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Candidate B edges ahead slightly on beat alignment (0.675 vs 0.636) and sharpness (7.94 vs 7.57), but those gains are marginal and both candidates sit ~31 ms behind the beat, whereas Candidate A keeps clean Lock-genre phrase execution with markedly lower transition jerk (377.6 vs 503.7 m/s^3) and foot sliding (14.3 vs 19.6 cm/s), making it the more physically credible delivery of crisp, snappy funky hits."
+  },
+  "452d4e7e07253a42": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A's +29.6 ms offset sits in the desired behind-the-beat pocket for a lazy feel and it has lower sharpness, speed and transition jerk, while B's +3.2 ms offset and higher sharpness read as more on-beat despite its better BAS and hit rate."
+  },
+  "2b8401653114a46d": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 2,
+    "reason": "A delivers usable motion with clearly tighter rhythm (BAS 0.471 vs 0.208, offset +58 ms vs -63 ms) and a better match to ballet-jazz content, while B's smoothness is undermined by near-static speed (0.12 m/s), off-genre Street Jazz phrases, and very poor beat contact, though A's high sharpness, jerk, and foot sliding keep it from being fully graceful."
+  },
+  "139c9f55beadf340": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Kinematics for the arm-focused theatrical style are nearly identical (spread 0.81 m, sharpness ~6.1), but A has better beat alignment (BAS 0.687 vs 0.607, Hit@100ms 72.7% vs 50.0%), lower transition jerk (322 vs 433 m/s^3), and Waack phrase genres that fit the arm-driven style."
+  },
+  "f5ad411583aa368f": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Candidate A delivers the crisper, more on-beat read the instruction asks for—higher BAS (0.663 vs 0.651), higher sharpness (6.68 vs 6.36), faster execution (0.57 m/s) and explicit Lock phrasing support the snap—while Candidate B's cleaner transitions (324.1 jerk, 12.0 cm/s sliding) and slightly tighter offset (+30.1 ms) don't offset its softer, less varied attack."
+  },
+  "84cd993cdd9cc60d": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 3,
+    "reason": "B has slightly higher BAS (0.663 vs 0.651) and sharpness (6.68 vs 6.36) with equal Hit@100ms (68%), which matters most for 'sharper on the beat', though its slightly higher jerk and foot sliding and its +31.6 ms lag keep the margin small."
+  },
+  "86d1862993b729e7": {
+    "winner": "B",
+    "style_rating_A": 4,
+    "style_rating_B": 4,
+    "reason": "Both read as the same fast, high-sharpness club footwork, but B is marginally cleaner on the rhythm and contact metrics that matter for an upbeat sharp style (BAS 0.708 vs 0.631, Hit@100ms 67.9% vs 60.7%, lower transition jerk 298.1 vs 301.7 m/s³ and less foot sliding 32.4 vs 33.0 cm/s), and A's all-House phrase labelling does not offset that consistent edge."
+  },
+  "d0a2c4393e85d7bf": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "Candidate B is clearly better locked to the music (BAS 0.494 vs 0.312, Hit@100ms 44.8% vs 27.6%) with far cleaner transitions (jerk 445.8 vs 899.4) and richer phrase variety, so its modest edge in foot sliding and slightly lower sharpness don't outweigh A's rhythmic misses and popping handoffs."
+  },
+  "38094e8e66e475c3": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "Both have near-identical speed and sharpness, but B has dead-on beat offset (+1.9ms vs +47ms, which is too late for an explosive style), higher BAS, more bounce for heavy impact, lower jerk and foot sliding, and genre-appropriate Krump/Break phrasing with higher diversity, outweighing A's slightly higher Hit@100ms."
+  },
+  "257c4eabceaf1c46": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate B aligns better rhythmically (BAS 0.548, 50% hits), but its sharpness of 8.99, transition jerk of 643 m/s^3, and 40.2 cm/s foot sliding are antithetical to \"sleek smooth stage waves\" and physically implausible on stage, while Candidate A's low sharpness (2.07), near-zero foot sliding (3.4 cm/s), and gentle behind-the-beat pocket (-27.8 ms) read as a clean, fluid wave phrase that better honors the requested style overall."
+  },
+  "882ffe41b0bb53ac": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "The instruction asks for sleek, smooth waves, and B delivers that with low sharpness (2.07), low transition jerk (35.6 vs 643 m/s^3) and minimal foot sliding (3.4 vs 40.2 cm/s), while A's higher sharpness (8.99) and heavy jerk and sliding make it choppy and physically implausible despite its better beat alignment (BAS 0.548 vs 0.270)."
+  },
+  "e8f4049dde8e931d": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A's unusually slow speed, low sharpness and near-zero foot sliding make it read as slow, dreamy and floating far more convincingly than B, whose fast, sharp, jerk-heavy motion with 65.6 cm/s of foot sliding contradicts the instruction and looks physically implausible, so B's modestly better beat alignment (BAS 0.353, still weak) does not outweigh that."
+  },
+  "243a79b0159cc20c": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 3,
+    "reason": "Nearly identical kinematics, but A has clearly better beat alignment (BAS 0.708 vs 0.631, Hit@100ms 67.9% vs 60.7%) and slightly lower jerk and foot sliding, which suits crisp upbeat footwork."
+  },
+  "30178992cda3979b": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "B executes Waack phrases throughout with clearly tighter rhythmic accuracy (BAS 0.687, Hit@100ms 72.7%, only -8.3ms offset) and cleaner transitions (jerk 322 vs 433, less foot sliding), which better supports the crisp, dramatic idol-arm theatricality the instruction calls for."
+  },
+  "64df8d075aa6c021": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "For a 'crisp snappy funky hits' brief, A's stronger on-beat precision (BAS 0.675, Hit@100ms 67.9%), higher sharpness (7.94 vs 7.57) and fuller spread outweigh its slightly rougher jerk and foot sliding, since B's lower jerk comes with softer hits, less clip diversity and weaker beat locking."
+  },
+  "ddb245aa2435fc80": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B's very low speed (0.10 m/s), soft sharpness (1.94), minimal bounce and near-zero foot sliding (3.0 cm/s) read as genuinely slow, dreamy and floating, with a slightly-behind-the-beat pocket that suits the mood, whereas A is too fast and sharp (0.93 m/s, sharpness 6.14) and drags its feet at 65.6 cm/s with heavy transition jerk, even though A aligns to the beat somewhat better."
+  },
+  "8baac5ae3267949c": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B is much tighter on the beat (BAS 0.727 vs 0.536, Hit@100ms 69.7% vs 45.5%) and has lower jerk and foot sliding, which outweighs A's slightly higher sharpness (9.37 vs 8.77) and its closer-to-zero offset."
+  },
+  "e4c4968e2641fbdf": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 3,
+    "reason": "A has much better beat alignment (BAS 0.49 vs 0.31) and half the transition jerk, with a slightly laid-back swagger offset, which outweighs B's higher energy and hip-hop phrasing and its lower foot sliding."
+  },
+  "cb9dba60d15ce5fd": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A delivers markedly better on-beat sharpness for the 'sharper on the beat' brief—higher BAS (0.727 vs 0.536) and Hit@100ms (69.7% vs 45.5%)—while also keeping transitions and footing cleaner (lower jerk 581.5 vs 637.7 and sliding 23.1 vs 31.4 cm/s); B's marginally higher sharpness and near-zero offset don't offset its weaker rhythmic accuracy and coarser motion quality."
+  },
+  "474325cbe5ec93ac": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A's LA/Middle Hip-hop phrase selection, +31.8 ms laid-back pocket, and lower sharpness (7.30) fit a lazy groove despite weaker raw beat hits and some foot sliding, whereas B's Waack/House/Break genres, early -12.6 ms timing, and sharper 7.98 attack contradict the requested style."
+  },
+  "db00a84d1e40a8df": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A delivers much stronger on-beat sharpness (BAS 0.708, Hit@100ms 64%, sharpness 6.99) with cleaner footwork (29.4 cm/s sliding) and Lock/Pop phrasing that fits the crisp instruction, while B's LA Hip-hop phrasing lands well off the grid and slides heavily despite its smoother transitions."
+  },
+  "bb77c0e54c656fbf": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Both sit slightly past the ideal laid-back pocket, but A's lower sharpness (6.36), smoother bounce, and cleaner transitions (271.5 jerk, 75.1 cm/s sliding) read as a genuinely relaxed late-night groove, while B's higher sharpness and Krump/Break phrase drift fight the laid-back brief despite its tighter beat alignment."
+  },
+  "a237cb40723a4d1c": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 3,
+    "reason": "B has softer, more flowing kinematics (lower sharpness 8.18, lower jerk 525.3, less foot sliding 42.8 cm/s) and clearly better rhythmic accuracy (BAS 0.610, Hit@100ms 50%) needed for a floating lyrical feel, while A's near-total Waack sequencing contradicts the graceful instruction despite a token Ballet Jazz phrase."
+  },
+  "e0f9ac504e3d70e4": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A has stronger beat alignment (BAS 0.748, Hit@100ms 67.9%), near-dead-on timing, slightly higher sharpness, much lower foot sliding, and genre-coherent Lock phrases, which together outweigh B's lower transition jerk and fit crisp funky hits better than B's scattered mix of genres."
+  },
+  "5773f83e6988282f": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A stays in Krump throughout with higher sharpness (8.84 vs 8.53), more bounce and spread for heavy impact, better beat alignment (BAS 0.512), and far cleaner footwork (27.4 vs 51.0 cm/s sliding), while B's Waack/Lock/hip-hop palette contradicts the Krump track and its aggressive style despite slightly lower transition jerk."
+  },
+  "81d784eb477277bf": {},
+  "2964cc2e997ada97": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B fits 'sharper on the beat' much better, with higher BAS (0.708 vs 0.481), higher Hit@100ms (64% vs 40%), higher sharpness, less than half the foot sliding and lower PFC, though its transition jerk is higher than A's."
+  },
+  "6c3a1bae0f104f7d": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "Both ride late of the beat, but B sits closer to the laid-back pocket (+52.7ms vs +57.2ms) with noticeably smoother, lower-sharpness motion and much cleaner transitions that resist A's genre-hopping Krump/Break/House sharpness, matching the late-night groove better despite A's higher beat-hit percentage."
+  },
+  "6176ce63281d7bed": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A stays true to House club footwork with better beat alignment (BAS 0.514, 39.3% hits), lower transition jerk, and less foot sliding, while B's faster, sharper motion is undermined by incoherent genre-hopping (Waack/Krump/Lock) and worse physical quality."
+  },
+  "936710c7256fb492": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B is clearly better on beat alignment (BAS 0.748 vs 0.527, Hit@100ms 67.9% vs 42.9%), slightly sharper, stays genre-consistent with the Lock track, and has much lower foot sliding (22.1 vs 56.1 cm/s), which outweighs its higher transition jerk."
+  },
+  "078dc616522f669d": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B actually dances Krump and its sharper (8.84), bouncier, heavier-impact kinematics with far less foot sliding (27.4 vs 51.0 cm/s) deliver the aggressive explosive brief better, while A's Waack/Lock-led phrases and heavy sliding undercut it despite a cleaner transition jerk."
+  },
+  "a1c055be7cec847c": {},
+  "2895422fbb35edc3": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A stays entirely in Waack with crisp, high-sharpness arm work (BAS 0.650, 68.2% beat hits, sharpness 6.76) that suits the dramatic theatrical idol-arm brief, while B mixes hip-hop and Krump phrases off the Waack track with weaker beat alignment, rougher transitions, and heavy foot sliding."
+  },
+  "39a4b2f98480ef11": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 5,
+    "reason": "Candidate B stays in Waack throughout, with sharper arms (6.76 vs 5.85), much tighter beat alignment (BAS 0.650 vs 0.431, 68.2% vs 36.4% hits), and cleaner execution (lower jerk 299.9 vs 398.1, less foot sliding 26.5 vs 48.7 cm/s), which suits the dramatic theatrical anime-idol arm styling far better than A's genre-mismatched hip-hop/krump phrases."
+  },
+  "9b2d64483ab63022": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "For a \"sharper on the beat\" request, Candidate A delivers the tighter rhythm (BAS 0.672, 63.6% hits within 100ms), crisper motion (sharpness 8.41), and cleaner footwork (27.2 cm/s sliding, PFC 2.30), whereas Candidate B's looser timing and 47.3 cm/s of foot sliding undercut the requested crispness despite its stronger genre match and lower transition jerk."
+  },
+  "e4713795398e9c2f": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A is Waack-dominant, matching the sleek wave brief, with far cleaner transitions and footing (jerk 311 vs 431, slide 43.5 vs 60.0 cm/s) and comparable beat alignment, while B's Break/Krump phrases cut against the smooth style and its motion quality is markedly rougher."
+  },
+  "136eab9f96cd4906": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "B keeps a genre-consistent House groove with tighter beat alignment (BAS 0.514, +15ms pocket) and noticeably cleaner footwork (lower transition jerk and foot sliding), whereas A's faster, sharper motion comes with rushing the beat (-26ms) and sloppier, jerkier transitions that undermine the club footwork feel."
+  },
+  "4690de5b8819cac1": {},
+  "11f04fbfdb2e221b": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "B's phrase selection is dominated by Waack (5 of 7, matching 'stage waves'), and its cleaner motion quality (Transition Jerk 311 vs 431, Foot Sliding 43.5 vs 60 cm/s, EDGE PFC 1.77 vs 2.40) plus slightly higher BAS and relaxed +40ms pocket sells a sleeker, smoother read without sacrificing beat alignment."
+  },
+  "3d3295be45944742": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "B hits the beat more reliably (BAS 0.672 vs 0.556, Hit@100ms 63.6% vs 57.6%) with higher kinematic sharpness (8.41 vs 7.98) and much cleaner foot contact (27.2 vs 47.3 cm/s), which outweighs its slightly looser +23.5 ms pocket and higher transition jerk."
+  },
+  "8b1e571d9e106fb6": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A delivers tighter rhythmic execution (BAS 0.579, 58.6% hits, +1.3 ms offset) with far cleaner transitions and plausibility (jerk 399.7, PFC 2.46), while B's extra energy and hip-hop emphasis are undercut by weaker beat alignment and markedly worse motion quality (jerk 900.8, PFC 7.10)."
+  },
+  "1845ea3614b14735": {},
+  "096b26444775d12d": {},
+  "ed00849fcfcd65bc": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A stays in the Middle/LA hip-hop idiom with a relaxed behind-the-beat pocket (+53ms), low sharpness (6.36) and clean transitions (jerk 271), whereas B's erratic genre-hopping, high sharpness (9.29) and near-900 jerk break the laid-back late-night feel."
+  },
+  "ced5bc3342b4ea7b": {
+    "winner": "A",
+    "style_rating_A": 5,
+    "style_rating_B": 2,
+    "reason": "Candidate A stays in the LA hip-hop lane with a +31.8 ms laid-back pocket and smoother, lower-sharpness movement plus far cleaner transitions, while Candidate B scatters across unrelated genres and is too sharp and jerky for a lazy feel."
+  },
+  "7e9e178b623dad65": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A keeps a coherent Krump phrase set with far tighter beat alignment (BAS 0.512, 53.6% Hit@100ms, +11.9 ms) and much cleaner mechanics (jerk 743 vs 888, foot sliding 27.4 vs 79.5 cm/s), so its sharpness reads as explosive and aggressive rather than merely fast; Candidate B's brief edge in raw sharpness and speed is undercut by a diffused genre mix, weak hits, a late +31.5 ms drift, and heavy sliding that saps impact."
+  },
+  "8fd4f274d81b3383": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A lands far closer to the beat (BAS 0.708, Hit@100ms 64%, +16ms offset) with clean transitions and low foot sliding, whereas B's marginally higher sharpness is undermined by poor beat alignment (+43ms, 32% hit rate), heavy sliding, and higher jerk."
+  },
+  "51a5e2ecc3741a8e": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A gives tight on-beat hits (BAS 0.748, Hit@100ms 67.9%, +5.3 ms offset) with genre-consistent Lock/Pop phrasing and much cleaner motion (jerk 600 vs 888, foot sliding 22 vs 80 cm/s, PFC 1.40 vs 5.12), while B's slightly higher sharpness cannot make up for its weak beat alignment and an incoherent mix of genres that clashes with a Lock track."
+  },
+  "5cd49785cac41801": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A tracks the beat far better (BAS 0.509 vs 0.377, near-zero offset) and is markedly smoother and more floating—lower bounce, lower sharpness, transition jerk of 554 vs 888, and foot sliding of 45.8 cm/s vs 79.5—while B's Break/Krump/Lock phrase mix contradicts the graceful lyrical instruction."
+  },
+  "ec49777425db9969": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "Candidate B keeps a coherent Middle/LA Hip-hop palette, sits slightly behind the beat (+52.7 ms) with softer sharpness (6.36) and much cleaner transitions (jerk 271.5, EDGE 2.06), matching the laid-back late-night pocket far better than A's sharp, genre-scattered krump/ballet mix."
+  },
+  "6293e9d86b36fe95": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "B stays in Krump for most of the phrase and lands beats far more dead-on (BAS 0.512, Hit@100ms 53.6%, +11.9 ms) with much cleaner footwork and transitions, while A's slight edge in speed and sharpness does not offset its one Krump phrase and weak, drifting beat alignment."
+  },
+  "a05db27c0926c958": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B sits in the lazy pocket (+31.8ms behind the beat) with smoother sharpness (7.30) and far cleaner transitions (jerk 349.9 vs 887.6) while staying on-genre, whereas A is sharp, high-jerk, and mostly non-hip-hop phrases."
+  },
+  "5cdd3a8cda161fd8": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "A has higher raw sharpness but lands 43ms late with only 32% hit rate plus rough transitions and heavy foot sliding, while B is sharper on the beat (BAS 0.708, 64% hits, +16ms) with clean, physically plausible motion."
+  },
+  "6164ac580ef729b1": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B lands crisp snappy hits far more reliably (BAS 0.748, Hit@100ms 67.9%, offset +5.3 ms) with genre-appropriate Lock phrases and much cleaner motion (foot sliding 22.1 cm/s, jerk 600.4), whereas A's slightly higher sharpness is undercut by sloppy timing (BAS 0.403, 79.5 cm/s sliding) and off-style Break/Krump/Ballet phrases."
+  },
+  "83881e215eb0419e": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A stays in Waack, whose dramatic arm-focused vocabulary fits the theatrical anime-idol request, and it pairs much stronger beat alignment (BAS 0.650, 68.2% hit) and wider spread with far lower transition jerk and foot sliding, whereas B's genre-hopping mix is poorly synced (31.8% hit) and physically messy."
+  },
+  "0d2b83c465cf53d0": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 3,
+    "reason": "B is mostly Waack and only slightly sharper, but its lower speed and bounce, much lower transition jerk (554 vs 888 m/s^3) and foot sliding (45.8 vs 79.5 cm/s), and better beat alignment fit a floating lyrical flow better than A's jarring Break/Krump/Lock mix."
+  },
+  "8acb6c4d580dc4c8": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Candidate A locks onto the beat far more tightly (BAS 0.543, Hit@100ms 48.3%, offset -1.8 ms) while keeping a street-coherent Break/LA Hip-hop phrase vocabulary, and its cleaner motion quality (foot sliding 57.9 cm/s vs 79.5, EDGE PFC 7.10 vs 5.12) sells the energetic swagger better than B's genre-diluted, looser delivery."
+  },
+  "de88de4bb04036e0": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Candidate A nails the sharper-on-the-beat brief with markedly higher beat alignment (BAS 0.672, Hit@100ms 63.6%, only +23.5 ms off) and far cleaner execution (jerk 650.7 vs 887.6, foot sliding 27.2 vs 79.5 cm/s), while B's slightly higher sharpness is undermined by poor beat locking, incoherent genre shifts, and visibly sloppy transitions."
+  },
+  "12077371713ee859": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A stays rhythmically tighter (BAS 0.514 vs 0.408) with coherent House phrasing and far cleaner mechanics (foot sliding 47.9 vs 79.5 cm/s, jerk 339.5 vs 887.6 m/s^3), while B's superior speed and sharpness are undercut by a scattered seven-genre mix and implausibly high sliding and transition jerk."
+  },
+  "7a8ae7027b9520c8": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "B stays inside street idioms (Break/LA Hip-hop) with tighter rhythmic accuracy (BAS 0.543, 48.3% hits, -1.8 ms offset) and less foot sliding, while A's Ballet Jazz detour and weaker beat alignment (0.444) undercut the swagger brief despite slightly lower transition jerk."
+  },
+  "6d669cdf1e6292db": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A holds Ballet Jazz phrasing throughout with smoother transitions (jerk 612 vs 888) and a soft late pocket suited to dreamy floating ballet, whereas B's tighter beat alignment is driven by Break/Krump/Lock/Hip-hop phrases that contradict the style."
+  },
+  "6048d9e3b90f4803": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B's much stronger beat alignment (BAS 0.672, Hit@100ms 63.6% vs 0.457/36.4%) and its Pop/Lock vocabulary deliver the requested sharp on-beat feel, and it does so with cleaner transitions (jerk 650.7 vs 887.6) and far less foot sliding (27.2 vs 79.5 cm/s), even though A edges it slightly on raw sharpness."
+  },
+  "98f3b56ccb880a9b": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "B keeps the requested house footwork intact with better beat alignment (BAS 0.514 vs 0.408), and its +15ms pocket sits well in a fast club groove while staying far cleaner in transitions and foot sliding; A's higher speed and sharpness come at the cost of 887.6 m/s^3 jerk, 79.5 cm/s skating, and a style-fragmented Break/Ballet/Krump/Lock genre sequence that undermines the footwork brief."
+  },
+  "1211877274d6bc18": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 3,
+    "reason": "B sustains Ballet Jazz across nearly every phrase and its slightly behind-beat pocket plus smoother transitions (jerk 612 vs 888) suit a dreamy floating feel, whereas A's Break/Krump/Lock mashup breaks the ballet style despite tighter beat hits and lower foot sliding."
+  },
+  "16df391d0fa79ec5": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A's Waack-dominant phrase sequence, lower sharpness (7.70) and far cleaner motion (jerk 311 vs 888, foot slide 43.5 vs 79.5 cm/s, EDGE PFC 1.77) match the sleek, smooth wave instruction and beat alignment better, while B's Krump/Lock/Break mix is jarring and physically implausible."
+  },
+  "cf60bcc770f26187": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "Candidate B stays in the Waack idiom the track and style call for, with theatrical arm spread (0.80 m) and far cleaner execution (BAS 0.650, Hit@100ms 68.2%, jerk 299.9, foot sliding 26.5 cm/s), whereas A's genre-hopping phrases break beat alignment (BAS 0.372) and introduce heavy jerk and sliding."
+  },
+  "ac94cc15f10f2539": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "B has smoother, lower-sharpness motion with wider spread, much lower transition jerk and foot sliding, and better beat alignment, so it fits the sleek, smooth wave style better than A's jarring Break-to-Krump genre jumps."
+  },
+  "0f117d6b26f98460": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Both sit in the desirable laid-back pocket, but A lands closer to the sweet spot at +31.8ms with clearly stronger rhythmic accuracy (BAS 0.461 vs 0.383, Hit@100ms 33.3% vs 24.2%) and lower foot sliding (85.6 vs 90.8 cm/s), while B's slightly softer sharpness and lower jerk don't offset its weaker beat locking and extra glide."
+  },
+  "4892c0da7e105b0a": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Candidate A locks the beat more cleanly (BAS 0.748, Hit@100ms 67.9% at a near-dead-on +5.3ms offset) with sharp, snappy kinematics, authentic Lock phrasing, and lower transition jerk and foot sliding, making it the crisper, more physically plausible read of the instruction, while Candidate B is marginally sharper but less on-beat, less grounded, and lacks genre labeling."
+  },
+  "73ac0db52b2dfb10": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "Candidate B better fits the graceful, floating lyrical style, with smoother and slower motion, lower sharpness, lower transition jerk and less foot sliding, and it also aligns better with the beat, while A's near-total reliance on sharp Waack phrases clashes with the Ballet Jazz lyrical intent."
+  },
+  "4c75e6676bf7e7c8": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 3,
+    "reason": "The candidates are nearly identical on beat alignment (equal 64% Hit@100ms, BAS 0.708 vs 0.715), but A edges ahead for a 'sharper' request with higher sharpness (6.99 vs 6.83), slightly tighter offset (+16.2 vs +17.7 ms), and lower transition jerk (640 vs 683 m/s^3), outweighing B's marginally better PFC."
+  },
+  "893ba125f3352318": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Candidate A nails the explosive Krump brief with higher Hit@100ms (53.6% vs 50.0%), tighter dead-on timing (+11.9ms vs +20.1ms), and higher sustained sharpness while keeping cleaner transitions (jerk 743 vs 798) and less foot slide (27.4 vs 32.0 cm/s), whereas B's marginal BAS/sharpness edge is undercut by looser beat hits, a near-20ms lag, and an unlabeled genre sequence."
+  },
+  "4977396e3e8e7524": {
+    "winner": "A",
+    "style_rating_A": 3,
+    "style_rating_B": 3,
+    "reason": "Both land in a similar late pocket with identical sharpness and kinematics, but A edges out on beat alignment (BAS 0.462 vs 0.453, Hit@100ms 36.7% vs 33.3%), carries a more behind-the-beat offset suited to a laid-back groove, and its LA hip-hop genre phrasing fits the late-night brief, while B's marginally lower transition jerk is offset by higher foot sliding."
+  },
+  "ab85ce9372806b6d": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A better matches the graceful floating lyrical brief with cleaner beat alignment (BAS 0.60, 55.6% hits), smoother transitions (jerk 371.8 vs 554.4) and far less foot sliding, while B is dominated by eight sharp Waack phrases and drifts into jerkier, faster motion that undercuts the lyrical flow."
+  },
+  "9c494395f17df44d": {
+    "winner": "B",
+    "style_rating_A": 4,
+    "style_rating_B": 5,
+    "reason": "Both hit the beat equally often and near-identically on BAS, but B delivers the requested sharper snap (sharpness 6.99 vs 6.83) with a slightly tighter beat offset (+16.2 vs +17.7 ms) while also having cleaner transitions (lower jerk 640 vs 683 and less foot sliding 29.4 vs 29.7 cm/s)."
+  },
+  "c34812d81a411c06": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "Both sit in the desirable lazy pocket, but B lands deeper in it (+31.8ms vs +23.8ms) with notably stronger beat alignment (BAS 0.461 vs 0.383, Hit@100ms 33.3% vs 24.2%) and less foot sliding, while its marginally higher sharpness/jerk remain close enough to feel like the same laid-back groove."
+  },
+  "2fb25032df9f81c3": {
+    "winner": "B",
+    "style_rating_A": 4,
+    "style_rating_B": 5,
+    "reason": "B lands crisper, better-aligned hits (BAS 0.748, Hit@100ms 67.9%) with realized Lock/Pop accents, more bounce for funky snap, and cleaner mechanics (lower transition jerk 600.4 m/s³, less foot sliding 22.1 cm/s), while A's marginally higher sharpness and 0.3ms offset don't offset its weaker rhythmic accuracy and rougher transitions."
+  },
+  "11a157666ee31e48": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "Candidate B aligns better with the upbeat club brief through higher beat alignment (0.565 vs 0.514), a 50% hit rate within 100ms versus 39.3%, marginally sharper movement and less foot sliding, while transition jerk is essentially equivalent."
+  },
+  "b0f3ebaa3ed9ac54": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Both sit in a behind-the-beat pocket and share nearly identical kinematics, but A's +46.9 ms offset is closer to the intended laid-back pocket window and it shows cleaner transitions (lower jerk 252.5 vs 271.5, EDGE PFC 1.97 vs 2.06), so its marginally better BAS for B doesn't outweigh the smoother, more physically plausible groove."
+  },
+  "4b9c79b87e78e71b": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "Candidate A executes authentic Waack phrases with far stronger beat alignment (BAS 0.650 vs 0.491, Hit@100ms 68.2% vs 36.4%), a tight +16ms pocket offset, sharper arm-driven kinematics (sharpness 6.76), and substantially cleaner execution (Transition Jerk 299.9 vs 456.4, Foot Sliding 26.5 vs 34.8 cm/s), all of which suit the dramatic theatrical idol-arm instruction, whereas B has no genre realization and is noticeably behind the beat and rougher in transition."
+  },
+  "1bda9c253c426504": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "B has the stronger rhythmic grounding (higher BAS and Hit@100ms) and a +25ms swagger pocket, plus much lower transition jerk and better EDGE PFC. These outweigh A's extra energy (higher speed and sharpness) and its lower foot sliding."
+  },
+  "a2ad595af9a3cf46": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A's waack-led phrasing and lower sharpness (7.70 vs 8.88) with far cleaner transition jerk (311 vs 536) plus a slight behind-the-beat pocket (+40ms) deliver the sleek, flowing wave aesthetic, whereas B is crisper, hits the beat early, and breaks the smoothness with sharper, jerkier transitions despite better beat accuracy."
+  },
+  "a3e863173a09ae5c": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "Both sit slightly behind the beat with similar sharpness, but A lands more hits on beat (BAS 0.672 vs 0.656, Hit@100ms 63.6% vs 57.6%) with smoother transitions (jerk 650.7 vs 716.9), better fitting the 'sharper on the beat' request despite marginally more foot sliding."
+  },
+  "feb660701dffeb4e": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 5,
+    "reason": "B locks waack arm accents to the beat (BAS 0.65, 68% hits, +16 ms pocket) with higher sharpness, cleaner transitions (jerk 300 vs 456) and less foot sliding, while A rushes ahead of the music (-35 ms) and lands under half the beats."
+  },
+  "d06a0e5f101f0a59": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "For a 'sharper on the beat' request, B scores higher on beat alignment (BAS 0.672 vs 0.656, Hit@100ms 63.6% vs 57.6%), matches A on sharpness, and has lower transition jerk, which outweighs its slightly higher foot sliding and offset."
+  },
+  "3d54821c2a6eaa04": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "For a fast upbeat club footwork brief, Candidate A lands closer to the beat (BAS 0.565 vs 0.514, Hit@100ms 50% vs 39.3%) with sharper, snappier kinematics (6.41 vs 6.28) while keeping foot sliding lower (46.5 vs 47.9 cm/s) at equivalent speed, bounce and spread."
+  },
+  "bbd1adb7eeee37bc": {
+    "winner": "B",
+    "style_rating_A": 2,
+    "style_rating_B": 4,
+    "reason": "Candidate B is slower (0.93 m/s) and smoother (sharpness 6.25) with far cleaner motion quality (jerk 258 vs 612, foot slide 73 vs 105 cm/s), better fitting the slow dreamy floating ballet feel, while A's fast sharp waacking-derived execution undercuts the dreamy quality; both sit a bit late on the beat, with B also scoring higher on beat alignment (BAS 0.438 vs 0.372)."
+  },
+  "9608f362fc39cfde": {
+    "winner": "B",
+    "style_rating_A": 3,
+    "style_rating_B": 4,
+    "reason": "B's LA hip-hop phrases and higher speed/sharpness (9.51) deliver the energetic street-swagger read that A's moderate 7.63 sharpness and +25ms lag soften, and B sits essentially dead-on the beat (-1.8ms) even if its transition jerk (900.8) is rougher than A's cleaner 484.8."
+  },
+  "ab074ea99fc22572": {},
+  "6126a6e00cc9a81d": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 2,
+    "reason": "A better matches the slow, dreamy, floating brief with lower speed, smoother sharpness, and far cleaner transitions and foot contact (jerk 258 vs 612, sliding 73 vs 105 cm/s), plus stronger beat alignment; B's Ballet Jazz genre label is offset by visibly sharper, faster, jerkier motion that reads as punchy rather than floating."
+  },
+  "f563a43d609ff351": {
+    "winner": "A",
+    "style_rating_A": 4,
+    "style_rating_B": 3,
+    "reason": "A edges B on BAS (0.527 vs 0.512) and delivers the explosive, heavy-impact read through greater speed, sharpness and spatial spread with consistently Krump phrases, whereas B's cleaner transitions and marginally tighter beat pocket are offset by Lock/Break phrases that dilute the required aggression."
+  }
+}

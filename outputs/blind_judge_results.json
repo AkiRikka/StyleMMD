@@ -1,0 +1,412 @@
+{
+  "judge_model": "claude-opus-5-5",
+  "judge_wire": "chat",
+  "actor_model": "gpt-6.2-astra",
+  "protocol": "Double-blinded A/B with position-swap consistency (2 orders per pair)",
+  "matchups": {
+    "audio_style_vs_beat_only": {
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "wins_left": 9,
+      "wins_right": 2,
+      "ties": 1,
+      "win_rate_left": 0.75,
+      "decisive_win_rate_left": 0.8182,
+      "mean_rating_left": 3.71,
+      "mean_rating_right": 2.67,
+      "trials": [
+        {
+          "case_id": "case01_po1_sharp",
+          "instruction": "sharper on the beat",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.5,
+          "reason_order1": "A delivers much stronger on-beat sharpness (BAS 0.708, Hit@100ms 64%, sharpness 6.99) with cleaner footwork (29.4 cm/s sliding) and Lock/Pop phrasing that fits the crisp instruction, while B's LA Hip-hop phrasing lands well off the grid and slides heavily despite its smoother transitions."
+        },
+        {
+          "case_id": "case02_lh4_lazy",
+          "instruction": "lazy hip-hop",
+          "order1_winner": "audio_style",
+          "order2_winner": "Tie",
+          "final_winner": "audio_style",
+          "rating_left": 3.5,
+          "rating_right": 2.5,
+          "reason_order1": "Candidate A's LA/Middle Hip-hop phrase selection, +31.8 ms laid-back pocket, and lower sharpness (7.30) fit a lazy groove despite weaker raw beat hits and some foot sliding, whereas B's Waack/House/Break genres, early -12.6 ms timing, and sharper 7.98 attack contradict the requested style."
+        },
+        {
+          "case_id": "case03_lo2_snappy",
+          "instruction": "crisp snappy funky hits",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.0,
+          "reason_order1": "Candidate A has stronger beat alignment (BAS 0.748, Hit@100ms 67.9%), near-dead-on timing, slightly higher sharpness, much lower foot sliding, and genre-coherent Lock phrases, which together outweigh B's lower transition jerk and fit crisp funky hits better than B's scattered mix of genres."
+        },
+        {
+          "case_id": "case04_mh3_laidback",
+          "instruction": "laid-back late-night groove",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 3.0,
+          "reason_order1": "Both sit slightly past the ideal laid-back pocket, but A's lower sharpness (6.36), smoother bounce, and cleaner transitions (271.5 jerk, 75.1 cm/s sliding) read as a genuinely relaxed late-night groove, while B's higher sharpness and Krump/Break phrase drift fight the laid-back brief despite its tighter beat alignment."
+        },
+        {
+          "case_id": "case05_jb5_graceful",
+          "instruction": "graceful floating lyrical flow",
+          "order1_winner": "beat_only",
+          "order2_winner": "Tie",
+          "final_winner": "beat_only",
+          "rating_left": 2.5,
+          "rating_right": 3.0,
+          "reason_order1": "B has softer, more flowing kinematics (lower sharpness 8.18, lower jerk 525.3, less foot sliding 42.8 cm/s) and clearly better rhythmic accuracy (BAS 0.610, Hit@100ms 50%) needed for a floating lyrical feel, while A's near-total Waack sequencing contradicts the graceful instruction despite a token Ballet Jazz phrase."
+        },
+        {
+          "case_id": "case06_kr2_explosive",
+          "instruction": "explosive aggressive heavy impact",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.0,
+          "reason_order1": "A stays in Krump throughout with higher sharpness (8.84 vs 8.53), more bounce and spread for heavy impact, better beat alignment (BAS 0.512), and far cleaner footwork (27.4 vs 51.0 cm/s sliding), while B's Waack/Lock/hip-hop palette contradicts the Krump track and its aggressive style despite slightly lower transition jerk."
+        },
+        {
+          "case_id": "case07_ho5_upbeat",
+          "instruction": "fast upbeat club footwork",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.5,
+          "reason_order1": "A stays true to House club footwork with better beat alignment (BAS 0.514, 39.3% hits), lower transition jerk, and less foot sliding, while B's faster, sharper motion is undermined by incoherent genre-hopping (Waack/Krump/Lock) and worse physical quality."
+        },
+        {
+          "case_id": "case08_wa0_theatrical",
+          "instruction": "dramatic theatrical anime idol arms",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.5,
+          "rating_right": 2.0,
+          "reason_order1": "Candidate A stays entirely in Waack with crisp, high-sharpness arm work (BAS 0.650, 68.2% beat hits, sharpness 6.76) that suits the dramatic theatrical idol-arm brief, while B mixes hip-hop and Krump phrases off the Waack track with weaker beat alignment, rougher transitions, and heavy foot sliding."
+        },
+        {
+          "case_id": "case09_br0_athletic",
+          "instruction": "energetic rhythmic street swagger",
+          "order1_winner": "Tie",
+          "order2_winner": "beat_only",
+          "final_winner": "beat_only",
+          "rating_left": 3.0,
+          "rating_right": 3.5,
+          "reason_order1": ""
+        },
+        {
+          "case_id": "case10_js3_sleek",
+          "instruction": "sleek smooth stage waves",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 3.0,
+          "reason_order1": "A is Waack-dominant, matching the sleek wave brief, with far cleaner transitions and footing (jerk 311 vs 431, slide 43.5 vs 60.0 cm/s) and comparable beat alignment, while B's Break/Krump phrases cut against the smooth style and its motion quality is markedly rougher."
+        },
+        {
+          "case_id": "case11_lh4_sharp_contrast",
+          "instruction": "sharper on the beat",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 3.0,
+          "reason_order1": "For a \"sharper on the beat\" request, Candidate A delivers the tighter rhythm (BAS 0.672, 63.6% hits within 100ms), crisper motion (sharpness 8.41), and cleaner footwork (27.2 cm/s sliding, PFC 2.30), whereas Candidate B's looser timing and 47.3 cm/s of foot sliding undercut the requested crispness despite its stronger genre match and lower transition jerk."
+        },
+        {
+          "case_id": "case12_ho5_conflict_stress",
+          "instruction": "slow dreamy floating ballet",
+          "order1_winner": "Tie",
+          "order2_winner": "Tie",
+          "final_winner": "Tie",
+          "rating_left": 3.0,
+          "rating_right": 3.0,
+          "reason_order1": ""
+        }
+      ]
+    },
+    "audio_style_vs_fixed": {
+      "left_condition": "audio_style",
+      "right_condition": "fixed",
+      "wins_left": 12,
+      "wins_right": 0,
+      "ties": 0,
+      "win_rate_left": 1.0,
+      "decisive_win_rate_left": 1.0,
+      "mean_rating_left": 3.96,
+      "mean_rating_right": 2.29,
+      "trials": [
+        {
+          "case_id": "case01_po1_sharp",
+          "instruction": "sharper on the beat",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.5,
+          "reason_order1": "A lands far closer to the beat (BAS 0.708, Hit@100ms 64%, +16ms offset) with clean transitions and low foot sliding, whereas B's marginally higher sharpness is undermined by poor beat alignment (+43ms, 32% hit rate), heavy sliding, and higher jerk."
+        },
+        {
+          "case_id": "case02_lh4_lazy",
+          "instruction": "lazy hip-hop",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.5,
+          "rating_right": 2.0,
+          "reason_order1": "Candidate A stays in the LA hip-hop lane with a +31.8 ms laid-back pocket and smoother, lower-sharpness movement plus far cleaner transitions, while Candidate B scatters across unrelated genres and is too sharp and jerky for a lazy feel."
+        },
+        {
+          "case_id": "case03_lo2_snappy",
+          "instruction": "crisp snappy funky hits",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.0,
+          "reason_order1": "A gives tight on-beat hits (BAS 0.748, Hit@100ms 67.9%, +5.3 ms offset) with genre-consistent Lock/Pop phrasing and much cleaner motion (jerk 600 vs 888, foot sliding 22 vs 80 cm/s, PFC 1.40 vs 5.12), while B's slightly higher sharpness cannot make up for its weak beat alignment and an incoherent mix of genres that clashes with a Lock track."
+        },
+        {
+          "case_id": "case04_mh3_laidback",
+          "instruction": "laid-back late-night groove",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.0,
+          "reason_order1": "A stays in the Middle/LA hip-hop idiom with a relaxed behind-the-beat pocket (+53ms), low sharpness (6.36) and clean transitions (jerk 271), whereas B's erratic genre-hopping, high sharpness (9.29) and near-900 jerk break the laid-back late-night feel."
+        },
+        {
+          "case_id": "case05_jb5_graceful",
+          "instruction": "graceful floating lyrical flow",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 3.5,
+          "rating_right": 2.0,
+          "reason_order1": "Candidate A tracks the beat far better (BAS 0.509 vs 0.377, near-zero offset) and is markedly smoother and more floating—lower bounce, lower sharpness, transition jerk of 554 vs 888, and foot sliding of 45.8 cm/s vs 79.5—while B's Break/Krump/Lock phrase mix contradicts the graceful lyrical instruction."
+        },
+        {
+          "case_id": "case06_kr2_explosive",
+          "instruction": "explosive aggressive heavy impact",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.5,
+          "reason_order1": "Candidate A keeps a coherent Krump phrase set with far tighter beat alignment (BAS 0.512, 53.6% Hit@100ms, +11.9 ms) and much cleaner mechanics (jerk 743 vs 888, foot sliding 27.4 vs 79.5 cm/s), so its sharpness reads as explosive and aggressive rather than merely fast; Candidate B's brief edge in raw sharpness and speed is undercut by a diffused genre mix, weak hits, a late +31.5 ms drift, and heavy sliding that saps impact."
+        },
+        {
+          "case_id": "case07_ho5_upbeat",
+          "instruction": "fast upbeat club footwork",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 3.0,
+          "reason_order1": "A stays rhythmically tighter (BAS 0.514 vs 0.408) with coherent House phrasing and far cleaner mechanics (foot sliding 47.9 vs 79.5 cm/s, jerk 339.5 vs 887.6 m/s^3), while B's superior speed and sharpness are undercut by a scattered seven-genre mix and implausibly high sliding and transition jerk."
+        },
+        {
+          "case_id": "case08_wa0_theatrical",
+          "instruction": "dramatic theatrical anime idol arms",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.0,
+          "reason_order1": "Candidate A stays in Waack, whose dramatic arm-focused vocabulary fits the theatrical anime-idol request, and it pairs much stronger beat alignment (BAS 0.650, 68.2% hit) and wider spread with far lower transition jerk and foot sliding, whereas B's genre-hopping mix is poorly synced (31.8% hit) and physically messy."
+        },
+        {
+          "case_id": "case09_br0_athletic",
+          "instruction": "energetic rhythmic street swagger",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 3.0,
+          "reason_order1": "Candidate A locks onto the beat far more tightly (BAS 0.543, Hit@100ms 48.3%, offset -1.8 ms) while keeping a street-coherent Break/LA Hip-hop phrase vocabulary, and its cleaner motion quality (foot sliding 57.9 cm/s vs 79.5, EDGE PFC 7.10 vs 5.12) sells the energetic swagger better than B's genre-diluted, looser delivery."
+        },
+        {
+          "case_id": "case10_js3_sleek",
+          "instruction": "sleek smooth stage waves",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.0,
+          "reason_order1": "Candidate A's Waack-dominant phrase sequence, lower sharpness (7.70) and far cleaner motion (jerk 311 vs 888, foot slide 43.5 vs 79.5 cm/s, EDGE PFC 1.77) match the sleek, smooth wave instruction and beat alignment better, while B's Krump/Lock/Break mix is jarring and physically implausible."
+        },
+        {
+          "case_id": "case11_lh4_sharp_contrast",
+          "instruction": "sharper on the beat",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 2.5,
+          "reason_order1": "Candidate A nails the sharper-on-the-beat brief with markedly higher beat alignment (BAS 0.672, Hit@100ms 63.6%, only +23.5 ms off) and far cleaner execution (jerk 650.7 vs 887.6, foot sliding 27.2 vs 79.5 cm/s), while B's slightly higher sharpness is undermined by poor beat locking, incoherent genre shifts, and visibly sloppy transitions."
+        },
+        {
+          "case_id": "case12_ho5_conflict_stress",
+          "instruction": "slow dreamy floating ballet",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 3.5,
+          "rating_right": 2.0,
+          "reason_order1": "A holds Ballet Jazz phrasing throughout with smoother transitions (jerk 612 vs 888) and a soft late pocket suited to dreamy floating ballet, whereas B's tighter beat alignment is driven by Break/Krump/Lock/Hip-hop phrases that contradict the style."
+        }
+      ]
+    },
+    "audio_style_vs_ablation_lexical_compiler": {
+      "left_condition": "audio_style",
+      "right_condition": "ablation_lexical_compiler",
+      "wins_left": 6,
+      "wins_right": 3,
+      "ties": 3,
+      "win_rate_left": 0.5,
+      "decisive_win_rate_left": 0.6667,
+      "mean_rating_left": 3.46,
+      "mean_rating_right": 3.42,
+      "trials": [
+        {
+          "case_id": "case01_po1_sharp",
+          "instruction": "sharper on the beat",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 3.5,
+          "reason_order1": "The candidates are nearly identical on beat alignment (equal 64% Hit@100ms, BAS 0.708 vs 0.715), but A edges ahead for a 'sharper' request with higher sharpness (6.99 vs 6.83), slightly tighter offset (+16.2 vs +17.7 ms), and lower transition jerk (640 vs 683 m/s^3), outweighing B's marginally better PFC."
+        },
+        {
+          "case_id": "case02_lh4_lazy",
+          "instruction": "lazy hip-hop",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 3.0,
+          "reason_order1": "Both sit in the desirable laid-back pocket, but A lands closer to the sweet spot at +31.8ms with clearly stronger rhythmic accuracy (BAS 0.461 vs 0.383, Hit@100ms 33.3% vs 24.2%) and lower foot sliding (85.6 vs 90.8 cm/s), while B's slightly softer sharpness and lower jerk don't offset its weaker beat locking and extra glide."
+        },
+        {
+          "case_id": "case03_lo2_snappy",
+          "instruction": "crisp snappy funky hits",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.5,
+          "rating_right": 3.5,
+          "reason_order1": "Candidate A locks the beat more cleanly (BAS 0.748, Hit@100ms 67.9% at a near-dead-on +5.3ms offset) with sharp, snappy kinematics, authentic Lock phrasing, and lower transition jerk and foot sliding, making it the crisper, more physically plausible read of the instruction, while Candidate B is marginally sharper but less on-beat, less grounded, and lacks genre labeling."
+        },
+        {
+          "case_id": "case04_mh3_laidback",
+          "instruction": "laid-back late-night groove",
+          "order1_winner": "audio_style",
+          "order2_winner": "ablation_lexical_compiler",
+          "final_winner": "Tie",
+          "rating_left": 3.0,
+          "rating_right": 3.5,
+          "reason_order1": "Both land in a similar late pocket with identical sharpness and kinematics, but A edges out on beat alignment (BAS 0.462 vs 0.453, Hit@100ms 36.7% vs 33.3%), carries a more behind-the-beat offset suited to a laid-back groove, and its LA hip-hop genre phrasing fits the late-night brief, while B's marginally lower transition jerk is offset by higher foot sliding."
+        },
+        {
+          "case_id": "case05_jb5_graceful",
+          "instruction": "graceful floating lyrical flow",
+          "order1_winner": "ablation_lexical_compiler",
+          "order2_winner": "ablation_lexical_compiler",
+          "final_winner": "ablation_lexical_compiler",
+          "rating_left": 2.0,
+          "rating_right": 4.0,
+          "reason_order1": "Candidate B better fits the graceful, floating lyrical style, with smoother and slower motion, lower sharpness, lower transition jerk and less foot sliding, and it also aligns better with the beat, while A's near-total reliance on sharp Waack phrases clashes with the Ballet Jazz lyrical intent."
+        },
+        {
+          "case_id": "case06_kr2_explosive",
+          "instruction": "explosive aggressive heavy impact",
+          "order1_winner": "audio_style",
+          "order2_winner": "ablation_lexical_compiler",
+          "final_winner": "Tie",
+          "rating_left": 3.5,
+          "rating_right": 3.5,
+          "reason_order1": "Candidate A nails the explosive Krump brief with higher Hit@100ms (53.6% vs 50.0%), tighter dead-on timing (+11.9ms vs +20.1ms), and higher sustained sharpness while keeping cleaner transitions (jerk 743 vs 798) and less foot slide (27.4 vs 32.0 cm/s), whereas B's marginal BAS/sharpness edge is undercut by looser beat hits, a near-20ms lag, and an unlabeled genre sequence."
+        },
+        {
+          "case_id": "case07_ho5_upbeat",
+          "instruction": "fast upbeat club footwork",
+          "order1_winner": "ablation_lexical_compiler",
+          "order2_winner": "ablation_lexical_compiler",
+          "final_winner": "ablation_lexical_compiler",
+          "rating_left": 3.0,
+          "rating_right": 4.0,
+          "reason_order1": "Candidate B aligns better with the upbeat club brief through higher beat alignment (0.565 vs 0.514), a 50% hit rate within 100ms versus 39.3%, marginally sharper movement and less foot sliding, while transition jerk is essentially equivalent."
+        },
+        {
+          "case_id": "case08_wa0_theatrical",
+          "instruction": "dramatic theatrical anime idol arms",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.5,
+          "rating_right": 2.5,
+          "reason_order1": "Candidate A executes authentic Waack phrases with far stronger beat alignment (BAS 0.650 vs 0.491, Hit@100ms 68.2% vs 36.4%), a tight +16ms pocket offset, sharper arm-driven kinematics (sharpness 6.76), and substantially cleaner execution (Transition Jerk 299.9 vs 456.4, Foot Sliding 26.5 vs 34.8 cm/s), all of which suit the dramatic theatrical idol-arm instruction, whereas B has no genre realization and is noticeably behind the beat and rougher in transition."
+        },
+        {
+          "case_id": "case09_br0_athletic",
+          "instruction": "energetic rhythmic street swagger",
+          "order1_winner": "ablation_lexical_compiler",
+          "order2_winner": "audio_style",
+          "final_winner": "Tie",
+          "rating_left": 3.5,
+          "rating_right": 3.5,
+          "reason_order1": "B has the stronger rhythmic grounding (higher BAS and Hit@100ms) and a +25ms swagger pocket, plus much lower transition jerk and better EDGE PFC. These outweigh A's extra energy (higher speed and sharpness) and its lower foot sliding."
+        },
+        {
+          "case_id": "case10_js3_sleek",
+          "instruction": "sleek smooth stage waves",
+          "order1_winner": "audio_style",
+          "order2_winner": "Tie",
+          "final_winner": "audio_style",
+          "rating_left": 3.5,
+          "rating_right": 3.0,
+          "reason_order1": "A's waack-led phrasing and lower sharpness (7.70 vs 8.88) with far cleaner transition jerk (311 vs 536) plus a slight behind-the-beat pocket (+40ms) deliver the sleek, flowing wave aesthetic, whereas B is crisper, hits the beat early, and breaks the smoothness with sharper, jerkier transitions despite better beat accuracy."
+        },
+        {
+          "case_id": "case11_lh4_sharp_contrast",
+          "instruction": "sharper on the beat",
+          "order1_winner": "audio_style",
+          "order2_winner": "audio_style",
+          "final_winner": "audio_style",
+          "rating_left": 4.0,
+          "rating_right": 3.0,
+          "reason_order1": "Both sit slightly behind the beat with similar sharpness, but A lands more hits on beat (BAS 0.672 vs 0.656, Hit@100ms 63.6% vs 57.6%) with smoother transitions (jerk 650.7 vs 716.9), better fitting the 'sharper on the beat' request despite marginally more foot sliding."
+        },
+        {
+          "case_id": "case12_ho5_conflict_stress",
+          "instruction": "slow dreamy floating ballet",
+          "order1_winner": "ablation_lexical_compiler",
+          "order2_winner": "ablation_lexical_compiler",
+          "final_winner": "ablation_lexical_compiler",
+          "rating_left": 2.0,
+          "rating_right": 4.0,
+          "reason_order1": "Candidate B is slower (0.93 m/s) and smoother (sharpness 6.25) with far cleaner motion quality (jerk 258 vs 612, foot slide 73 vs 105 cm/s), better fitting the slow dreamy floating ballet feel, while A's fast sharp waacking-derived execution undercuts the dreamy quality; both sit a bit late on the beat, with B also scoring higher on beat alignment (BAS 0.438 vs 0.372)."
+        }
+      ]
+    }
+  },
+  "api_usage": {
+    "api_calls": 72,
+    "prompt_tokens": 68364,
+    "completion_tokens": 44179
+  }
+}

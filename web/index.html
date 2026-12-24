@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StyleMMD — Audio &amp; Language-Conditioned Digital Human Choreography</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="badge">NLP Track C3</span>
+        <h1>StyleMMD</h1>
+        <span class="subtitle">Audio + Style-Instruction MMD Choreography Benchmark</span>
+      </div>
+      <div class="mode-tabs">
+        <button id="tab-compare" class="tab-btn active">3-Way Comparison</button>
+        <button id="tab-blind" class="tab-btn">Blinded A/B Eval</button>
+      </div>
+      <div class="case-selector-wrap">
+        <label for="model-select">Avatar</label>
+        <select id="model-select">
+          <option value="sakuraba_ema" selected>Sakuraba Ema</option>
+          <option value="tda_miku">Tda Miku V4X</option>
+          <option value="tda_teto">Tda Kasane Teto</option>
+          <option value="usada_pekora">Usada Pekora</option>
+          <option value="miku_q">MikuQ (Chibi)</option>
+        </select>
+        <label for="case-select">Case</label>
+        <select id="case-select"></select>
+      </div>
+    </header>
+
+    <section class="prompt-banner">
+      <div class="prompt-main">
+        <span class="prompt-label">STYLE INSTRUCTION</span>
+        <span id="prompt-text" class="prompt-quote">Loading...</span>
+        <span id="track-meta" class="track-pill"></span>
+      </div>
+      <div id="spec-pills" class="spec-pills"></div>
+    </section>
+
+    <main class="stage-container">
+      <canvas id="stage-canvas"></canvas>
+
+      <!-- 3-Way Stage Overlays -->
+      <div id="compare-overlays" class="stage-overlays">
+        <div class="avatar-hud hud-left">
+          <div class="hud-title"><span class="dot dot-fixed"></span>Fixed Playback</div>
+          <div class="hud-clip" id="clip-fixed">—</div>
+          <div class="hud-metrics" id="metrics-fixed"></div>
+        </div>
+        <div class="avatar-hud hud-center">
+          <div class="hud-title"><span class="dot dot-beat"></span>Beat-Matched Retrieval</div>
+          <div class="hud-clip" id="clip-beat_only">—</div>
+          <div class="hud-metrics" id="metrics-beat_only"></div>
+        </div>
+        <div class="avatar-hud hud-right">
+          <div class="hud-title"><span class="dot dot-style"></span>Audio + Style (Ours)</div>
+          <div class="hud-clip" id="clip-audio_style">—</div>
+          <div class="hud-metrics" id="metrics-audio_style"></div>
+        </div>
+      </div>
+
+      <!-- Blinded A/B Eval Overlay -->
+      <div id="blind-overlays" class="stage-overlays hidden">
+        <div class="avatar-hud hud-blind-a">
+          <div class="hud-title"><span class="dot dot-beat"></span>Dancer A (Blinded)</div>
+          <div class="hud-clip">Identity hidden until export</div>
+        </div>
+        <div class="avatar-hud hud-blind-b">
+          <div class="hud-title"><span class="dot dot-style"></span>Dancer B (Blinded)</div>
+          <div class="hud-clip">Identity hidden until export</div>
+        </div>
+        <div class="blind-vote-bar">
+          <div class="blind-meta-row">
+            <span id="blind-progress">Trial 1 / 12</span>
+            <input id="rater-id" type="text" placeholder="Your nickname (e.g. Rater-1)" value="Rater-1" />
+            <span class="blind-q">Watch 5–8s, then choose which dancer better matches BOTH the audio beat and style instruction:</span>
+          </div>
+          <div class="vote-btns">
+            <button id="vote-a" class="vote-btn">Prefer Dancer A (Left)</button>
+            <button id="vote-tie" class="vote-btn secondary">Tie / Similar</button>
+            <button id="vote-b" class="vote-btn">Prefer Dancer B (Right)</button>
+            <button id="export-votes" class="vote-btn export">Export / Copy Results</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blind Eval Completion Modal (Zero-backend WeChat copy + JSON download!) -->
+      <div id="blind-done-modal" class="done-modal hidden">
+        <div class="done-card">
+          <h2>All 12 Blinded Trials Completed!</h2>
+          <p id="done-summary">Thank you for helping evaluate StyleMMD! Click below to copy your anonymous result JSON and send it back on WeChat (or download the file).</p>
+          <textarea id="done-json" readonly rows="6"></textarea>
+          <div class="done-actions">
+            <button id="btn-copy-json" class="vote-btn export">Copy Results to Clipboard</button>
+            <button id="btn-dl-json" class="vote-btn">Download JSON File</button>
+            <button id="btn-close-modal" class="vote-btn secondary">Close</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="loading-overlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <div id="loading-text">Loading Tda Miku V4X &amp; VMD Motions...</div>
+      </div>
+    </main>
+
+    <footer class="controls-bar">
+      <div class="transport">
+        <button id="btn-play" class="play-btn">▶ Play</button>
+        <button id="btn-restart" class="icon-btn" title="Restart">⏮</button>
+        <button id="btn-cam-front" class="cam-btn active">Front</button>
+        <button id="btn-cam-angle" class="cam-btn">3/4 Stage</button>
+        <button id="btn-cam-close" class="cam-btn">Focus Ours</button>
+        <span id="time-display" class="time-display">0.00s / 16.00s</span>
+      </div>
+      <div class="timeline-wrap">
+        <div id="beat-markers" class="beat-markers"></div>
+        <input id="scrubber" type="range" min="0" max="16" step="0.01" value="0" />
+      </div>
+    </footer>
+  </div>
+  <audio id="audio-player" preload="auto"></audio>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

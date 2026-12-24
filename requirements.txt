@@ -1,0 +1,11 @@
+numpy>=1.26,<3.0
+scipy>=1.13
+librosa>=0.10.2
+soundfile>=0.12.1
+scikit-learn>=1.5
+pydantic>=2.7
+openai>=1.50
+matplotlib>=3.9
+pillow>=10.3
+pandas>=2.2
+tqdm>=4.66

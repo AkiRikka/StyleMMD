@@ -1,0 +1,132 @@
+{
+  "rater_id": "xxx",
+  "submitted_at": "2026-12-17T06:27:25.337Z",
+  "total_votes": 12,
+  "summary_wins": {
+    "tie": 1,
+    "audio_style": 5,
+    "beat_only": 6
+  },
+  "votes": [
+    {
+      "case_id": "case01_po1_sharp",
+      "music_id": "mPO1",
+      "instruction": "sharper on the beat",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "tie",
+      "winner_condition": "tie",
+      "timestamp": "2026-12-17T06:25:07.766Z"
+    },
+    {
+      "case_id": "case02_lh4_lazy",
+      "music_id": "mLH4",
+      "instruction": "lazy hip-hop",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "A",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T06:25:20.428Z"
+    },
+    {
+      "case_id": "case03_lo2_snappy",
+      "music_id": "mLO2",
+      "instruction": "crisp snappy funky hits",
+      "left_condition": "beat_only",
+      "right_condition": "audio_style",
+      "choice": "B",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T06:25:36.290Z"
+    },
+    {
+      "case_id": "case04_mh3_laidback",
+      "music_id": "mMH3",
+      "instruction": "laid-back late-night groove",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "A",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T06:25:48.197Z"
+    },
+    {
+      "case_id": "case05_jb5_graceful",
+      "music_id": "mJB5",
+      "instruction": "graceful floating lyrical flow",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "A",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T06:26:02.141Z"
+    },
+    {
+      "case_id": "case06_kr2_explosive",
+      "music_id": "mKR2",
+      "instruction": "explosive aggressive heavy impact",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "B",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T06:26:15.511Z"
+    },
+    {
+      "case_id": "case07_ho5_upbeat",
+      "music_id": "mHO5",
+      "instruction": "fast upbeat club footwork",
+      "left_condition": "beat_only",
+      "right_condition": "audio_style",
+      "choice": "A",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T06:26:25.688Z"
+    },
+    {
+      "case_id": "case08_wa0_theatrical",
+      "music_id": "mWA0",
+      "instruction": "dramatic theatrical anime idol arms",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "A",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T06:26:33.970Z"
+    },
+    {
+      "case_id": "case09_br0_athletic",
+      "music_id": "mBR0",
+      "instruction": "energetic rhythmic street swagger",
+      "left_condition": "beat_only",
+      "right_condition": "audio_style",
+      "choice": "A",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T06:26:47.197Z"
+    },
+    {
+      "case_id": "case10_js3_sleek",
+      "music_id": "mJS3",
+      "instruction": "sleek smooth stage waves",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "B",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T06:26:56.087Z"
+    },
+    {
+      "case_id": "case11_lh4_sharp_contrast",
+      "music_id": "mLH4",
+      "instruction": "sharper on the beat",
+      "left_condition": "beat_only",
+      "right_condition": "audio_style",
+      "choice": "A",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T06:27:10.235Z"
+    },
+    {
+      "case_id": "case12_ho5_conflict_stress",
+      "music_id": "mHO5",
+      "instruction": "slow dreamy floating ballet",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "B",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T06:27:25.336Z"
+    }
+  ]
+}

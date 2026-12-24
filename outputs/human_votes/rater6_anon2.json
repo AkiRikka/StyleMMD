@@ -1,0 +1,131 @@
+{
+  "rater_id": "Rater-6 (default Rater-1)",
+  "submitted_at": "2026-12-17T07:28:48.908Z",
+  "total_votes": 12,
+  "summary_wins": {
+    "audio_style": 7,
+    "beat_only": 5
+  },
+  "votes": [
+    {
+      "case_id": "case01_po1_sharp",
+      "music_id": "mPO1",
+      "instruction": "sharper on the beat",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "A",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T07:27:21.576Z"
+    },
+    {
+      "case_id": "case02_lh4_lazy",
+      "music_id": "mLH4",
+      "instruction": "lazy hip-hop",
+      "left_condition": "beat_only",
+      "right_condition": "audio_style",
+      "choice": "A",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T07:27:27.043Z"
+    },
+    {
+      "case_id": "case03_lo2_snappy",
+      "music_id": "mLO2",
+      "instruction": "crisp snappy funky hits",
+      "left_condition": "beat_only",
+      "right_condition": "audio_style",
+      "choice": "B",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T07:27:31.693Z"
+    },
+    {
+      "case_id": "case04_mh3_laidback",
+      "music_id": "mMH3",
+      "instruction": "laid-back late-night groove",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "A",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T07:27:52.476Z"
+    },
+    {
+      "case_id": "case05_jb5_graceful",
+      "music_id": "mJB5",
+      "instruction": "graceful floating lyrical flow",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "B",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T07:27:58.026Z"
+    },
+    {
+      "case_id": "case06_kr2_explosive",
+      "music_id": "mKR2",
+      "instruction": "explosive aggressive heavy impact",
+      "left_condition": "beat_only",
+      "right_condition": "audio_style",
+      "choice": "B",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T07:28:05.334Z"
+    },
+    {
+      "case_id": "case07_ho5_upbeat",
+      "music_id": "mHO5",
+      "instruction": "fast upbeat club footwork",
+      "left_condition": "beat_only",
+      "right_condition": "audio_style",
+      "choice": "A",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T07:28:11.667Z"
+    },
+    {
+      "case_id": "case08_wa0_theatrical",
+      "music_id": "mWA0",
+      "instruction": "dramatic theatrical anime idol arms",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "A",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T07:28:14.776Z"
+    },
+    {
+      "case_id": "case09_br0_athletic",
+      "music_id": "mBR0",
+      "instruction": "energetic rhythmic street swagger",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "B",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T07:28:26.025Z"
+    },
+    {
+      "case_id": "case10_js3_sleek",
+      "music_id": "mJS3",
+      "instruction": "sleek smooth stage waves",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "B",
+      "winner_condition": "beat_only",
+      "timestamp": "2026-12-17T07:28:29.542Z"
+    },
+    {
+      "case_id": "case11_lh4_sharp_contrast",
+      "music_id": "mLH4",
+      "instruction": "sharper on the beat",
+      "left_condition": "audio_style",
+      "right_condition": "beat_only",
+      "choice": "A",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T07:28:34.442Z"
+    },
+    {
+      "case_id": "case12_ho5_conflict_stress",
+      "music_id": "mHO5",
+      "instruction": "slow dreamy floating ballet",
+      "left_condition": "beat_only",
+      "right_condition": "audio_style",
+      "choice": "B",
+      "winner_condition": "audio_style",
+      "timestamp": "2026-12-17T07:28:48.908Z"
+    }
+  ]
+}

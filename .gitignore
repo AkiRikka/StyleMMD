@@ -1,0 +1,35 @@
+# Python & OS
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Secrets (NEVER commit API keys)
+.env
+
+# Raw AIST++ data & large regenerated binary artifacts
+# (automatically fetched/rebuilt via scripts/download_heldout_audio.py,
+#  scripts/build_clip_library.py, and scripts/run_benchmark.py)
+data/motions.zip
+data/aist_motions/
+data/audio/
+data/clips/clips_data.npz
+data/models/
+
+# Web build artifacts, generated audio/VMD exports, and third-party PMX models
+# (Respect MMD model creator redistribution licenses: PMX rigs stay local)
+web/node_modules/
+web/dist/
+web/deploy_blind/
+web/public/models/
+web/public/audio/
+web/public/vmd/
+
+# Report PDF/LaTeX & personal presentation notes (submitted separately, not published)
+report/
+outputs/PITCH_SCRIPT*.md
+outputs/poster_assets/
+outputs/237_StyleMMD_Poster_Print.pdf
+outputs/StyleMMD_Poster.pptx
+outputs/StyleMMD_Poster.html
+outputs/poster_preview-*.png

@@ -1,0 +1,3394 @@
+[
+  {
+    "clip_id": "clip_00_gBR_mBR5",
+    "index": 0,
+    "source_file": "gBR_sBM_cAll_d05_mBR5_ch01",
+    "genre_code": "gBR",
+    "genre_name": "Break",
+    "music_id": "mBR5",
+    "dancer_id": "d05",
+    "native_bpm": 126.0,
+    "num_frames": 57,
+    "duration_sec": 1.9,
+    "features": {
+      "energy": 0.4205,
+      "sharpness": 0.4017,
+      "bounce": 0.2031,
+      "spread": 0.3229,
+      "upper_ratio": 0.2209,
+      "foot_stability": 0.4989
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.0715,
+      "sharpness": 6.788,
+      "vertical_bounce": 0.0347,
+      "spatial_spread": 0.6455,
+      "upper_body_ratio": 0.5035,
+      "foot_stability": 0.5893,
+      "mean_jerk": 283.87,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2321,
+      0.4464,
+      0.7321
+    ],
+    "tags": [
+      "break",
+      "toprock",
+      "street",
+      "athletic",
+      "energetic",
+      "footwork",
+      "hip-hop"
+    ],
+    "caption": "Break dance clip (126 BPM): breakdance toprock with athletic rhythmic footwork, dynamic weight shifts, and energetic street swagger. Kinematics: moderate-energy, clean rhythmic accents, level poised glide, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_01_gBR_mBR2",
+    "index": 1,
+    "source_file": "gBR_sBM_cAll_d06_mBR2_ch02",
+    "genre_code": "gBR",
+    "genre_name": "Break",
+    "music_id": "mBR2",
+    "dancer_id": "d06",
+    "native_bpm": 108.0,
+    "num_frames": 67,
+    "duration_sec": 2.2333,
+    "features": {
+      "energy": 0.4819,
+      "sharpness": 0.5312,
+      "bounce": 0.3411,
+      "spread": 0.1296,
+      "upper_ratio": 0.0908,
+      "foot_stability": 0.0757
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.1606,
+      "sharpness": 7.6895,
+      "vertical_bounce": 0.0519,
+      "spatial_spread": 0.6032,
+      "upper_body_ratio": 0.4538,
+      "foot_stability": 0.2424,
+      "mean_jerk": 401.7,
+      "num_kinematic_beats": 7
+    },
+    "accent_phases": [
+      0.0606,
+      0.197,
+      0.3485,
+      0.4697,
+      0.6212,
+      0.7576,
+      0.9091
+    ],
+    "tags": [
+      "break",
+      "toprock",
+      "street",
+      "athletic",
+      "energetic",
+      "footwork",
+      "hip-hop"
+    ],
+    "caption": "Break dance clip (108 BPM): breakdance toprock with athletic rhythmic footwork, dynamic weight shifts, and energetic street swagger. Kinematics: moderate-energy, clean rhythmic accents, level poised glide, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_02_gBR_mBR5",
+    "index": 2,
+    "source_file": "gBR_sBM_cAll_d05_mBR5_ch02",
+    "genre_code": "gBR",
+    "genre_name": "Break",
+    "music_id": "mBR5",
+    "dancer_id": "d05",
+    "native_bpm": 126.0,
+    "num_frames": 57,
+    "duration_sec": 1.9,
+    "features": {
+      "energy": 0.4459,
+      "sharpness": 0.5967,
+      "bounce": 0.2914,
+      "spread": 0.4765,
+      "upper_ratio": 0.0,
+      "foot_stability": 0.0414
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.1082,
+      "sharpness": 8.1449,
+      "vertical_bounce": 0.0457,
+      "spatial_spread": 0.6791,
+      "upper_body_ratio": 0.4182,
+      "foot_stability": 0.2143,
+      "mean_jerk": 473.28,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.1607,
+      0.4107,
+      0.6607,
+      0.9286
+    ],
+    "tags": [
+      "break",
+      "toprock",
+      "street",
+      "athletic",
+      "energetic",
+      "footwork",
+      "hip-hop"
+    ],
+    "caption": "Break dance clip (126 BPM): breakdance toprock with athletic rhythmic footwork, dynamic weight shifts, and energetic street swagger. Kinematics: moderate-energy, clean rhythmic accents, level poised glide, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_03_gBR_mBR1",
+    "index": 3,
+    "source_file": "gBR_sBM_cAll_d04_mBR1_ch01",
+    "genre_code": "gBR",
+    "genre_name": "Break",
+    "music_id": "mBR1",
+    "dancer_id": "d04",
+    "native_bpm": 102.0,
+    "num_frames": 71,
+    "duration_sec": 2.3667,
+    "features": {
+      "energy": 0.5399,
+      "sharpness": 0.6172,
+      "bounce": 0.5185,
+      "spread": 0.4468,
+      "upper_ratio": 0.3638,
+      "foot_stability": 0.634
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.2448,
+      "sharpness": 8.2873,
+      "vertical_bounce": 0.074,
+      "spatial_spread": 0.6726,
+      "upper_body_ratio": 0.558,
+      "foot_stability": 0.7,
+      "mean_jerk": 371.79,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.2,
+      0.4714,
+      0.6286,
+      0.7714
+    ],
+    "tags": [
+      "break",
+      "toprock",
+      "street",
+      "athletic",
+      "energetic",
+      "footwork",
+      "hip-hop"
+    ],
+    "caption": "Break dance clip (102 BPM): breakdance toprock with athletic rhythmic footwork, dynamic weight shifts, and energetic street swagger. Kinematics: moderate-energy, clean rhythmic accents, steady subtle groove, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_04_gBR_mBR4",
+    "index": 4,
+    "source_file": "gBR_sBM_cAll_d06_mBR4_ch01",
+    "genre_code": "gBR",
+    "genre_name": "Break",
+    "music_id": "mBR4",
+    "dancer_id": "d06",
+    "native_bpm": 120.0,
+    "num_frames": 60,
+    "duration_sec": 2.0,
+    "features": {
+      "energy": 0.618,
+      "sharpness": 0.7228,
+      "bounce": 0.4443,
+      "spread": 0.5229,
+      "upper_ratio": 0.2961,
+      "foot_stability": 0.4624
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.3582,
+      "sharpness": 9.0216,
+      "vertical_bounce": 0.0648,
+      "spatial_spread": 0.6892,
+      "upper_body_ratio": 0.5322,
+      "foot_stability": 0.5593,
+      "mean_jerk": 477.17,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2034,
+      0.4746,
+      0.7119
+    ],
+    "tags": [
+      "break",
+      "toprock",
+      "street",
+      "athletic",
+      "energetic",
+      "footwork",
+      "hip-hop"
+    ],
+    "caption": "Break dance clip (120 BPM): breakdance toprock with athletic rhythmic footwork, dynamic weight shifts, and energetic street swagger. Kinematics: moderate-energy, very sharp crisp staccato accents, steady subtle groove, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_05_gBR_mBR2",
+    "index": 5,
+    "source_file": "gBR_sBM_cAll_d04_mBR2_ch02",
+    "genre_code": "gBR",
+    "genre_name": "Break",
+    "music_id": "mBR2",
+    "dancer_id": "d04",
+    "native_bpm": 108.0,
+    "num_frames": 67,
+    "duration_sec": 2.2333,
+    "features": {
+      "energy": 0.6668,
+      "sharpness": 0.8215,
+      "bounce": 0.3339,
+      "spread": 0.1758,
+      "upper_ratio": 0.0745,
+      "foot_stability": 0.0388
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.4291,
+      "sharpness": 9.7088,
+      "vertical_bounce": 0.051,
+      "spatial_spread": 0.6133,
+      "upper_body_ratio": 0.4476,
+      "foot_stability": 0.2121,
+      "mean_jerk": 581.17,
+      "num_kinematic_beats": 6
+    },
+    "accent_phases": [
+      0.1515,
+      0.3182,
+      0.5455,
+      0.6818,
+      0.8182,
+      0.9697
+    ],
+    "tags": [
+      "break",
+      "toprock",
+      "street",
+      "athletic",
+      "energetic",
+      "footwork",
+      "hip-hop"
+    ],
+    "caption": "Break dance clip (108 BPM): breakdance toprock with athletic rhythmic footwork, dynamic weight shifts, and energetic street swagger. Kinematics: moderate-energy, very sharp crisp staccato accents, level poised glide, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_06_gBR_mBR3",
+    "index": 6,
+    "source_file": "gBR_sBM_cAll_d04_mBR3_ch01",
+    "genre_code": "gBR",
+    "genre_name": "Break",
+    "music_id": "mBR3",
+    "dancer_id": "d04",
+    "native_bpm": 114.0,
+    "num_frames": 63,
+    "duration_sec": 2.1,
+    "features": {
+      "energy": 0.7912,
+      "sharpness": 0.9833,
+      "bounce": 0.7267,
+      "spread": 0.5175,
+      "upper_ratio": 0.306,
+      "foot_stability": 0.3703
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.6097,
+      "sharpness": 10.8341,
+      "vertical_bounce": 0.1,
+      "spatial_spread": 0.688,
+      "upper_body_ratio": 0.536,
+      "foot_stability": 0.4839,
+      "mean_jerk": 638.27,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2258,
+      0.4839,
+      0.7581
+    ],
+    "tags": [
+      "break",
+      "toprock",
+      "street",
+      "athletic",
+      "energetic",
+      "footwork",
+      "hip-hop"
+    ],
+    "caption": "Break dance clip (114 BPM): breakdance toprock with athletic rhythmic footwork, dynamic weight shifts, and energetic street swagger. Kinematics: high-energy explosive, very sharp crisp staccato accents, strong bouncy vertical groove, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_07_gBR_mBR1",
+    "index": 7,
+    "source_file": "gBR_sBM_cAll_d05_mBR1_ch02",
+    "genre_code": "gBR",
+    "genre_name": "Break",
+    "music_id": "mBR1",
+    "dancer_id": "d05",
+    "native_bpm": 102.0,
+    "num_frames": 71,
+    "duration_sec": 2.3667,
+    "features": {
+      "energy": 1.0,
+      "sharpness": 1.0,
+      "bounce": 0.5583,
+      "spread": 0.4927,
+      "upper_ratio": 0.199,
+      "foot_stability": 0.024
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.9491,
+      "sharpness": 12.2524,
+      "vertical_bounce": 0.079,
+      "spatial_spread": 0.6826,
+      "upper_body_ratio": 0.4951,
+      "foot_stability": 0.2,
+      "mean_jerk": 844.43,
+      "num_kinematic_beats": 6
+    },
+    "accent_phases": [
+      0.0857,
+      0.2286,
+      0.3571,
+      0.5,
+      0.6571,
+      0.8143
+    ],
+    "tags": [
+      "break",
+      "toprock",
+      "street",
+      "athletic",
+      "energetic",
+      "footwork",
+      "hip-hop"
+    ],
+    "caption": "Break dance clip (102 BPM): breakdance toprock with athletic rhythmic footwork, dynamic weight shifts, and energetic street swagger. Kinematics: high-energy explosive, very sharp crisp staccato accents, steady subtle groove, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_08_gHO_mHO4",
+    "index": 8,
+    "source_file": "gHO_sBM_cAll_d20_mHO4_ch02",
+    "genre_code": "gHO",
+    "genre_name": "House",
+    "music_id": "mHO4",
+    "dancer_id": "d20",
+    "native_bpm": 130.0,
+    "num_frames": 55,
+    "duration_sec": 1.8333,
+    "features": {
+      "energy": 0.1939,
+      "sharpness": 0.1695,
+      "bounce": 0.3981,
+      "spread": 0.2089,
+      "upper_ratio": 0.1257,
+      "foot_stability": 0.7063
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.7424,
+      "sharpness": 5.1728,
+      "vertical_bounce": 0.059,
+      "spatial_spread": 0.6206,
+      "upper_body_ratio": 0.4671,
+      "foot_stability": 0.7593,
+      "mean_jerk": 169.13,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2963,
+      0.5556,
+      0.8148
+    ],
+    "tags": [
+      "house",
+      "fast",
+      "upbeat",
+      "footwork",
+      "fluid",
+      "club",
+      "bouncy",
+      "energetic"
+    ],
+    "caption": "House dance clip (130 BPM): house dance with fast fluid jacking torso groove, nimble upbeat footwork, light bouncing steps, and club energy. Kinematics: low-energy relaxed chill, soft smooth legato flow, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_09_gHO_mHO0",
+    "index": 9,
+    "source_file": "gHO_sBM_cAll_d19_mHO0_ch01",
+    "genre_code": "gHO",
+    "genre_name": "House",
+    "music_id": "mHO0",
+    "dancer_id": "d19",
+    "native_bpm": 116.0,
+    "num_frames": 62,
+    "duration_sec": 2.0667,
+    "features": {
+      "energy": 0.1727,
+      "sharpness": 0.2079,
+      "bounce": 0.3451,
+      "spread": 0.085,
+      "upper_ratio": 0.2867,
+      "foot_stability": 0.28
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.7116,
+      "sharpness": 5.4399,
+      "vertical_bounce": 0.0524,
+      "spatial_spread": 0.5935,
+      "upper_body_ratio": 0.5286,
+      "foot_stability": 0.4098,
+      "mean_jerk": 185.64,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.0492,
+      0.3115,
+      0.4426,
+      0.7049,
+      0.8361
+    ],
+    "tags": [
+      "house",
+      "fast",
+      "upbeat",
+      "footwork",
+      "fluid",
+      "club",
+      "bouncy",
+      "energetic"
+    ],
+    "caption": "House dance clip (116 BPM): house dance with fast fluid jacking torso groove, nimble upbeat footwork, light bouncing steps, and club energy. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_10_gHO_mHO0",
+    "index": 10,
+    "source_file": "gHO_sBM_cAll_d19_mHO0_ch02",
+    "genre_code": "gHO",
+    "genre_name": "House",
+    "music_id": "mHO0",
+    "dancer_id": "d19",
+    "native_bpm": 116.0,
+    "num_frames": 62,
+    "duration_sec": 2.0667,
+    "features": {
+      "energy": 0.2884,
+      "sharpness": 0.2105,
+      "bounce": 0.6833,
+      "spread": 0.0,
+      "upper_ratio": 0.2052,
+      "foot_stability": 0.5
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8796,
+      "sharpness": 5.4585,
+      "vertical_bounce": 0.0946,
+      "spatial_spread": 0.5737,
+      "upper_body_ratio": 0.4975,
+      "foot_stability": 0.5902,
+      "mean_jerk": 192.75,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.082,
+      0.2295,
+      0.459,
+      0.6066,
+      0.8852
+    ],
+    "tags": [
+      "house",
+      "fast",
+      "upbeat",
+      "footwork",
+      "fluid",
+      "club",
+      "bouncy",
+      "energetic"
+    ],
+    "caption": "House dance clip (116 BPM): house dance with fast fluid jacking torso groove, nimble upbeat footwork, light bouncing steps, and club energy. Kinematics: low-energy relaxed chill, soft smooth legato flow, strong bouncy vertical groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_11_gHO_mHO2",
+    "index": 11,
+    "source_file": "gHO_sBM_cAll_d21_mHO2_ch02",
+    "genre_code": "gHO",
+    "genre_name": "House",
+    "music_id": "mHO2",
+    "dancer_id": "d21",
+    "native_bpm": 124.0,
+    "num_frames": 58,
+    "duration_sec": 1.9333,
+    "features": {
+      "energy": 0.304,
+      "sharpness": 0.2315,
+      "bounce": 0.6062,
+      "spread": 0.1377,
+      "upper_ratio": 0.1548,
+      "foot_stability": 0.4435
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.9023,
+      "sharpness": 5.6047,
+      "vertical_bounce": 0.085,
+      "spatial_spread": 0.605,
+      "upper_body_ratio": 0.4782,
+      "foot_stability": 0.5439,
+      "mean_jerk": 223.28,
+      "num_kinematic_beats": 2
+    },
+    "accent_phases": [
+      0.3684,
+      0.8772
+    ],
+    "tags": [
+      "house",
+      "fast",
+      "upbeat",
+      "footwork",
+      "fluid",
+      "club",
+      "bouncy",
+      "energetic"
+    ],
+    "caption": "House dance clip (124 BPM): house dance with fast fluid jacking torso groove, nimble upbeat footwork, light bouncing steps, and club energy. Kinematics: low-energy relaxed chill, soft smooth legato flow, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_12_gHO_mHO0",
+    "index": 12,
+    "source_file": "gHO_sBM_cAll_d20_mHO0_ch01",
+    "genre_code": "gHO",
+    "genre_name": "House",
+    "music_id": "mHO0",
+    "dancer_id": "d20",
+    "native_bpm": 116.0,
+    "num_frames": 62,
+    "duration_sec": 2.0667,
+    "features": {
+      "energy": 0.2801,
+      "sharpness": 0.312,
+      "bounce": 0.4947,
+      "spread": 0.1565,
+      "upper_ratio": 0.0763,
+      "foot_stability": 0.32
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8675,
+      "sharpness": 6.1646,
+      "vertical_bounce": 0.0711,
+      "spatial_spread": 0.6091,
+      "upper_body_ratio": 0.4483,
+      "foot_stability": 0.4426,
+      "mean_jerk": 252.06,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.1967,
+      0.5082,
+      0.6557,
+      0.8197
+    ],
+    "tags": [
+      "house",
+      "fast",
+      "upbeat",
+      "footwork",
+      "fluid",
+      "club",
+      "bouncy",
+      "energetic"
+    ],
+    "caption": "House dance clip (116 BPM): house dance with fast fluid jacking torso groove, nimble upbeat footwork, light bouncing steps, and club energy. Kinematics: low-energy relaxed chill, soft smooth legato flow, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_13_gHO_mHO3",
+    "index": 13,
+    "source_file": "gHO_sBM_cAll_d19_mHO3_ch02",
+    "genre_code": "gHO",
+    "genre_name": "House",
+    "music_id": "mHO3",
+    "dancer_id": "d19",
+    "native_bpm": 127.0,
+    "num_frames": 57,
+    "duration_sec": 1.9,
+    "features": {
+      "energy": 0.4332,
+      "sharpness": 0.3342,
+      "bounce": 0.9233,
+      "spread": 0.1564,
+      "upper_ratio": 0.1646,
+      "foot_stability": 0.085
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.0898,
+      "sharpness": 6.3188,
+      "vertical_bounce": 0.1246,
+      "spatial_spread": 0.6091,
+      "upper_body_ratio": 0.482,
+      "foot_stability": 0.25,
+      "mean_jerk": 298.74,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.0714,
+      0.2143,
+      0.4821,
+      0.7321
+    ],
+    "tags": [
+      "house",
+      "fast",
+      "upbeat",
+      "footwork",
+      "fluid",
+      "club",
+      "bouncy",
+      "energetic"
+    ],
+    "caption": "House dance clip (127 BPM): house dance with fast fluid jacking torso groove, nimble upbeat footwork, light bouncing steps, and club energy. Kinematics: moderate-energy, soft smooth legato flow, strong bouncy vertical groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_14_gHO_mHO3",
+    "index": 14,
+    "source_file": "gHO_sBM_cAll_d21_mHO3_ch01",
+    "genre_code": "gHO",
+    "genre_name": "House",
+    "music_id": "mHO3",
+    "dancer_id": "d21",
+    "native_bpm": 127.0,
+    "num_frames": 57,
+    "duration_sec": 1.9,
+    "features": {
+      "energy": 0.3991,
+      "sharpness": 0.4093,
+      "bounce": 0.5415,
+      "spread": 0.4615,
+      "upper_ratio": 0.3321,
+      "foot_stability": 0.281
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.0403,
+      "sharpness": 6.8415,
+      "vertical_bounce": 0.0769,
+      "spatial_spread": 0.6758,
+      "upper_body_ratio": 0.5459,
+      "foot_stability": 0.4107,
+      "mean_jerk": 318.27,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.1429,
+      0.3571,
+      0.5179,
+      0.8036
+    ],
+    "tags": [
+      "house",
+      "fast",
+      "upbeat",
+      "footwork",
+      "fluid",
+      "club",
+      "bouncy",
+      "energetic"
+    ],
+    "caption": "House dance clip (127 BPM): house dance with fast fluid jacking torso groove, nimble upbeat footwork, light bouncing steps, and club energy. Kinematics: moderate-energy, clean rhythmic accents, steady subtle groove, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_15_gHO_mHO3",
+    "index": 15,
+    "source_file": "gHO_sBM_cAll_d19_mHO3_ch01",
+    "genre_code": "gHO",
+    "genre_name": "House",
+    "music_id": "mHO3",
+    "dancer_id": "d19",
+    "native_bpm": 127.0,
+    "num_frames": 57,
+    "duration_sec": 1.9,
+    "features": {
+      "energy": 0.4352,
+      "sharpness": 0.4655,
+      "bounce": 0.5564,
+      "spread": 0.1888,
+      "upper_ratio": 0.2901,
+      "foot_stability": 0.085
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.0927,
+      "sharpness": 7.2322,
+      "vertical_bounce": 0.0788,
+      "spatial_spread": 0.6162,
+      "upper_body_ratio": 0.5299,
+      "foot_stability": 0.25,
+      "mean_jerk": 388.4,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.25,
+      0.5179,
+      0.7679
+    ],
+    "tags": [
+      "house",
+      "fast",
+      "upbeat",
+      "footwork",
+      "fluid",
+      "club",
+      "bouncy",
+      "energetic"
+    ],
+    "caption": "House dance clip (127 BPM): house dance with fast fluid jacking torso groove, nimble upbeat footwork, light bouncing steps, and club energy. Kinematics: moderate-energy, clean rhythmic accents, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_16_gJB_mJB0",
+    "index": 16,
+    "source_file": "gJB_sBM_cAll_d08_mJB0_ch02",
+    "genre_code": "gJB",
+    "genre_name": "Ballet Jazz",
+    "music_id": "mJB0",
+    "dancer_id": "d08",
+    "native_bpm": 82.0,
+    "num_frames": 88,
+    "duration_sec": 2.9333,
+    "features": {
+      "energy": 0.6781,
+      "sharpness": 0.4877,
+      "bounce": 0.7321,
+      "spread": 0.734,
+      "upper_ratio": 0.3712,
+      "foot_stability": 0.2287
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.4455,
+      "sharpness": 7.3869,
+      "vertical_bounce": 0.1007,
+      "spatial_spread": 0.7353,
+      "upper_body_ratio": 0.5609,
+      "foot_stability": 0.3678,
+      "mean_jerk": 453.62,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.2644,
+      0.5057,
+      0.6207,
+      0.7586
+    ],
+    "tags": [
+      "ballet",
+      "lyrical",
+      "graceful",
+      "flowing",
+      "soft",
+      "smooth",
+      "elegant",
+      "floating",
+      "gentle"
+    ],
+    "caption": "Ballet Jazz dance clip (82 BPM): ballet jazz dance with graceful flowing extensions, soft lyrical turns, floating legato arm arcs, and elegant posture. Kinematics: moderate-energy, clean rhythmic accents, strong bouncy vertical groove, wide expansive arm and leg reach, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_17_gJB_mJB1",
+    "index": 17,
+    "source_file": "gJB_sBM_cAll_d08_mJB1_ch02",
+    "genre_code": "gJB",
+    "genre_name": "Ballet Jazz",
+    "music_id": "mJB1",
+    "dancer_id": "d08",
+    "native_bpm": 90.0,
+    "num_frames": 80,
+    "duration_sec": 2.6667,
+    "features": {
+      "energy": 0.8041,
+      "sharpness": 0.6871,
+      "bounce": 0.5923,
+      "spread": 0.7569,
+      "upper_ratio": 0.4205,
+      "foot_stability": 0.1197
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.6284,
+      "sharpness": 8.7734,
+      "vertical_bounce": 0.0832,
+      "spatial_spread": 0.7403,
+      "upper_body_ratio": 0.5797,
+      "foot_stability": 0.2785,
+      "mean_jerk": 620.88,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.0759,
+      0.3038,
+      0.5316,
+      0.7848,
+      0.9114
+    ],
+    "tags": [
+      "ballet",
+      "lyrical",
+      "graceful",
+      "flowing",
+      "soft",
+      "smooth",
+      "elegant",
+      "floating",
+      "gentle"
+    ],
+    "caption": "Ballet Jazz dance clip (90 BPM): ballet jazz dance with graceful flowing extensions, soft lyrical turns, floating legato arm arcs, and elegant posture. Kinematics: high-energy explosive, clean rhythmic accents, steady subtle groove, wide expansive arm and leg reach, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_18_gJB_mJB0",
+    "index": 18,
+    "source_file": "gJB_sBM_cAll_d08_mJB0_ch01",
+    "genre_code": "gJB",
+    "genre_name": "Ballet Jazz",
+    "music_id": "mJB0",
+    "dancer_id": "d08",
+    "native_bpm": 82.0,
+    "num_frames": 88,
+    "duration_sec": 2.9333,
+    "features": {
+      "energy": 0.7429,
+      "sharpness": 0.7611,
+      "bounce": 0.4775,
+      "spread": 0.7074,
+      "upper_ratio": 0.6169,
+      "foot_stability": 0.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.5395,
+      "sharpness": 9.2887,
+      "vertical_bounce": 0.0689,
+      "spatial_spread": 0.7295,
+      "upper_body_ratio": 0.6547,
+      "foot_stability": 0.1609,
+      "mean_jerk": 570.64,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.4138,
+      0.6897,
+      0.8966
+    ],
+    "tags": [
+      "ballet",
+      "lyrical",
+      "graceful",
+      "flowing",
+      "soft",
+      "smooth",
+      "elegant",
+      "floating",
+      "gentle"
+    ],
+    "caption": "Ballet Jazz dance clip (82 BPM): ballet jazz dance with graceful flowing extensions, soft lyrical turns, floating legato arm arcs, and elegant posture. Kinematics: high-energy explosive, very sharp crisp staccato accents, steady subtle groove, wide expansive arm and leg reach, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_19_gJB_mJB4",
+    "index": 19,
+    "source_file": "gJB_sBM_cAll_d08_mJB4_ch01",
+    "genre_code": "gJB",
+    "genre_name": "Ballet Jazz",
+    "music_id": "mJB4",
+    "dancer_id": "d08",
+    "native_bpm": 116.0,
+    "num_frames": 62,
+    "duration_sec": 2.0667,
+    "features": {
+      "energy": 0.9221,
+      "sharpness": 0.7934,
+      "bounce": 0.043,
+      "spread": 0.7855,
+      "upper_ratio": 0.6196,
+      "foot_stability": 0.54
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.7998,
+      "sharpness": 9.5129,
+      "vertical_bounce": 0.0147,
+      "spatial_spread": 0.7466,
+      "upper_body_ratio": 0.6557,
+      "foot_stability": 0.623,
+      "mean_jerk": 735.62,
+      "num_kinematic_beats": 2
+    },
+    "accent_phases": [
+      0.1148,
+      0.541
+    ],
+    "tags": [
+      "ballet",
+      "lyrical",
+      "graceful",
+      "flowing",
+      "soft",
+      "smooth",
+      "elegant",
+      "floating",
+      "gentle"
+    ],
+    "caption": "Ballet Jazz dance clip (116 BPM): ballet jazz dance with graceful flowing extensions, soft lyrical turns, floating legato arm arcs, and elegant posture. Kinematics: high-energy explosive, very sharp crisp staccato accents, level poised glide, wide expansive arm and leg reach, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_20_gJB_mJB4",
+    "index": 20,
+    "source_file": "gJB_sBM_cAll_d08_mJB4_ch02",
+    "genre_code": "gJB",
+    "genre_name": "Ballet Jazz",
+    "music_id": "mJB4",
+    "dancer_id": "d08",
+    "native_bpm": 116.0,
+    "num_frames": 62,
+    "duration_sec": 2.0667,
+    "features": {
+      "energy": 1.0,
+      "sharpness": 0.8376,
+      "bounce": 0.6651,
+      "spread": 0.7255,
+      "upper_ratio": 0.4183,
+      "foot_stability": 0.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.9298,
+      "sharpness": 9.8208,
+      "vertical_bounce": 0.0923,
+      "spatial_spread": 0.7335,
+      "upper_body_ratio": 0.5789,
+      "foot_stability": 0.1803,
+      "mean_jerk": 741.86,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.082,
+      0.2295,
+      0.5902,
+      0.7213
+    ],
+    "tags": [
+      "ballet",
+      "lyrical",
+      "graceful",
+      "flowing",
+      "soft",
+      "smooth",
+      "elegant",
+      "floating",
+      "gentle"
+    ],
+    "caption": "Ballet Jazz dance clip (116 BPM): ballet jazz dance with graceful flowing extensions, soft lyrical turns, floating legato arm arcs, and elegant posture. Kinematics: high-energy explosive, very sharp crisp staccato accents, strong bouncy vertical groove, wide expansive arm and leg reach, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_21_gJB_mJB0",
+    "index": 21,
+    "source_file": "gJB_sBM_cAll_d07_mJB0_ch01",
+    "genre_code": "gJB",
+    "genre_name": "Ballet Jazz",
+    "music_id": "mJB0",
+    "dancer_id": "d07",
+    "native_bpm": 82.0,
+    "num_frames": 88,
+    "duration_sec": 2.9333,
+    "features": {
+      "energy": 0.8495,
+      "sharpness": 0.9231,
+      "bounce": 0.0,
+      "spread": 0.6389,
+      "upper_ratio": 0.6495,
+      "foot_stability": 0.3409
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.6943,
+      "sharpness": 10.4152,
+      "vertical_bounce": 0.008,
+      "spatial_spread": 0.7146,
+      "upper_body_ratio": 0.6671,
+      "foot_stability": 0.4598,
+      "mean_jerk": 836.17,
+      "num_kinematic_beats": 6
+    },
+    "accent_phases": [
+      0.069,
+      0.1724,
+      0.3218,
+      0.5632,
+      0.8161,
+      0.931
+    ],
+    "tags": [
+      "ballet",
+      "lyrical",
+      "graceful",
+      "flowing",
+      "soft",
+      "smooth",
+      "elegant",
+      "floating",
+      "gentle"
+    ],
+    "caption": "Ballet Jazz dance clip (82 BPM): ballet jazz dance with graceful flowing extensions, soft lyrical turns, floating legato arm arcs, and elegant posture. Kinematics: high-energy explosive, very sharp crisp staccato accents, level poised glide, balanced medium stance, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_22_gJB_mJB2",
+    "index": 22,
+    "source_file": "gJB_sBM_cAll_d09_mJB2_ch02",
+    "genre_code": "gJB",
+    "genre_name": "Ballet Jazz",
+    "music_id": "mJB2",
+    "dancer_id": "d09",
+    "native_bpm": 98.0,
+    "num_frames": 73,
+    "duration_sec": 2.4333,
+    "features": {
+      "energy": 0.8689,
+      "sharpness": 0.9211,
+      "bounce": 0.9019,
+      "spread": 0.7223,
+      "upper_ratio": 0.3848,
+      "foot_stability": 0.0002
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.7225,
+      "sharpness": 10.4017,
+      "vertical_bounce": 0.1219,
+      "spatial_spread": 0.7328,
+      "upper_body_ratio": 0.566,
+      "foot_stability": 0.1806,
+      "mean_jerk": 802.73,
+      "num_kinematic_beats": 6
+    },
+    "accent_phases": [
+      0.1111,
+      0.3333,
+      0.4444,
+      0.5556,
+      0.8194,
+      0.9444
+    ],
+    "tags": [
+      "ballet",
+      "lyrical",
+      "graceful",
+      "flowing",
+      "soft",
+      "smooth",
+      "elegant",
+      "floating",
+      "gentle"
+    ],
+    "caption": "Ballet Jazz dance clip (98 BPM): ballet jazz dance with graceful flowing extensions, soft lyrical turns, floating legato arm arcs, and elegant posture. Kinematics: high-energy explosive, very sharp crisp staccato accents, strong bouncy vertical groove, wide expansive arm and leg reach, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_23_gJB_mJB1",
+    "index": 23,
+    "source_file": "gJB_sBM_cAll_d08_mJB1_ch01",
+    "genre_code": "gJB",
+    "genre_name": "Ballet Jazz",
+    "music_id": "mJB1",
+    "dancer_id": "d08",
+    "native_bpm": 90.0,
+    "num_frames": 80,
+    "duration_sec": 2.6667,
+    "features": {
+      "energy": 1.0,
+      "sharpness": 0.987,
+      "bounce": 0.6291,
+      "spread": 0.7365,
+      "upper_ratio": 0.5581,
+      "foot_stability": 0.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.9407,
+      "sharpness": 10.8597,
+      "vertical_bounce": 0.0878,
+      "spatial_spread": 0.7359,
+      "upper_body_ratio": 0.6322,
+      "foot_stability": 0.0886,
+      "mean_jerk": 664.23,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.1013,
+      0.4684,
+      0.7595
+    ],
+    "tags": [
+      "ballet",
+      "lyrical",
+      "graceful",
+      "flowing",
+      "soft",
+      "smooth",
+      "elegant",
+      "floating",
+      "gentle"
+    ],
+    "caption": "Ballet Jazz dance clip (90 BPM): ballet jazz dance with graceful flowing extensions, soft lyrical turns, floating legato arm arcs, and elegant posture. Kinematics: high-energy explosive, very sharp crisp staccato accents, steady subtle groove, wide expansive arm and leg reach, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_24_gKR_mKR0",
+    "index": 24,
+    "source_file": "gKR_sBM_cAll_d28_mKR0_ch01",
+    "genre_code": "gKR",
+    "genre_name": "Krump",
+    "music_id": "mKR0",
+    "dancer_id": "d28",
+    "native_bpm": 84.0,
+    "num_frames": 86,
+    "duration_sec": 2.8667,
+    "features": {
+      "energy": 0.0139,
+      "sharpness": 0.0,
+      "bounce": 0.498,
+      "spread": 0.0,
+      "upper_ratio": 0.0,
+      "foot_stability": 0.8852
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.481,
+      "sharpness": 3.7653,
+      "vertical_bounce": 0.0715,
+      "spatial_spread": 0.5257,
+      "upper_body_ratio": 0.3688,
+      "foot_stability": 0.9059,
+      "mean_jerk": 107.17,
+      "num_kinematic_beats": 6
+    },
+    "accent_phases": [
+      0.0941,
+      0.2588,
+      0.5059,
+      0.6,
+      0.7765,
+      0.9412
+    ],
+    "tags": [
+      "krump",
+      "explosive",
+      "aggressive",
+      "powerful",
+      "heavy",
+      "intense",
+      "sharp",
+      "stomps"
+    ],
+    "caption": "Krump dance clip (84 BPM): krump dance with explosive aggressive chest pops, heavy stomps, powerful forceful arm swings, and raw intense impact. Kinematics: low-energy relaxed chill, soft smooth legato flow, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_25_gKR_mKR4",
+    "index": 25,
+    "source_file": "gKR_sBM_cAll_d29_mKR4_ch02",
+    "genre_code": "gKR",
+    "genre_name": "Krump",
+    "music_id": "mKR4",
+    "dancer_id": "d29",
+    "native_bpm": 116.0,
+    "num_frames": 62,
+    "duration_sec": 2.0667,
+    "features": {
+      "energy": 0.0251,
+      "sharpness": 0.0,
+      "bounce": 0.3036,
+      "spread": 0.4667,
+      "upper_ratio": 0.6681,
+      "foot_stability": 1.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.4973,
+      "sharpness": 3.787,
+      "vertical_bounce": 0.0472,
+      "spatial_spread": 0.6769,
+      "upper_body_ratio": 0.6742,
+      "foot_stability": 1.0,
+      "mean_jerk": 112.01,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.0492,
+      0.1803,
+      0.4426,
+      0.8033,
+      0.9344
+    ],
+    "tags": [
+      "krump",
+      "explosive",
+      "aggressive",
+      "powerful",
+      "heavy",
+      "intense",
+      "sharp",
+      "stomps"
+    ],
+    "caption": "Krump dance clip (116 BPM): krump dance with explosive aggressive chest pops, heavy stomps, powerful forceful arm swings, and raw intense impact. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, balanced medium stance, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_26_gKR_mKR4",
+    "index": 26,
+    "source_file": "gKR_sBM_cAll_d29_mKR4_ch01",
+    "genre_code": "gKR",
+    "genre_name": "Krump",
+    "music_id": "mKR4",
+    "dancer_id": "d29",
+    "native_bpm": 116.0,
+    "num_frames": 62,
+    "duration_sec": 2.0667,
+    "features": {
+      "energy": 0.0863,
+      "sharpness": 0.0802,
+      "bounce": 0.3288,
+      "spread": 0.4183,
+      "upper_ratio": 0.0171,
+      "foot_stability": 1.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.5861,
+      "sharpness": 4.5515,
+      "vertical_bounce": 0.0504,
+      "spatial_spread": 0.6663,
+      "upper_body_ratio": 0.4256,
+      "foot_stability": 1.0,
+      "mean_jerk": 167.83,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.082,
+      0.2131,
+      0.7213
+    ],
+    "tags": [
+      "krump",
+      "explosive",
+      "aggressive",
+      "powerful",
+      "heavy",
+      "intense",
+      "sharp",
+      "stomps"
+    ],
+    "caption": "Krump dance clip (116 BPM): krump dance with explosive aggressive chest pops, heavy stomps, powerful forceful arm swings, and raw intense impact. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_27_gKR_mKR5",
+    "index": 27,
+    "source_file": "gKR_sBM_cAll_d29_mKR5_ch01",
+    "genre_code": "gKR",
+    "genre_name": "Krump",
+    "music_id": "mKR5",
+    "dancer_id": "d29",
+    "native_bpm": 126.0,
+    "num_frames": 57,
+    "duration_sec": 1.9,
+    "features": {
+      "energy": 0.1883,
+      "sharpness": 0.2238,
+      "bounce": 0.3851,
+      "spread": 0.8317,
+      "upper_ratio": 0.0,
+      "foot_stability": 0.9564
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.7343,
+      "sharpness": 5.5504,
+      "vertical_bounce": 0.0574,
+      "spatial_spread": 0.7567,
+      "upper_body_ratio": 0.3828,
+      "foot_stability": 0.9643,
+      "mean_jerk": 247.3,
+      "num_kinematic_beats": 2
+    },
+    "accent_phases": [
+      0.3214,
+      0.4821
+    ],
+    "tags": [
+      "krump",
+      "explosive",
+      "aggressive",
+      "powerful",
+      "heavy",
+      "intense",
+      "sharp",
+      "stomps"
+    ],
+    "caption": "Krump dance clip (126 BPM): krump dance with explosive aggressive chest pops, heavy stomps, powerful forceful arm swings, and raw intense impact. Kinematics: low-energy relaxed chill, soft smooth legato flow, steady subtle groove, wide expansive arm and leg reach, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_28_gKR_mKR4",
+    "index": 28,
+    "source_file": "gKR_sBM_cAll_d30_mKR4_ch02",
+    "genre_code": "gKR",
+    "genre_name": "Krump",
+    "music_id": "mKR4",
+    "dancer_id": "d30",
+    "native_bpm": 116.0,
+    "num_frames": 62,
+    "duration_sec": 2.0667,
+    "features": {
+      "energy": 0.1879,
+      "sharpness": 0.3885,
+      "bounce": 0.8757,
+      "spread": 0.3438,
+      "upper_ratio": 0.7466,
+      "foot_stability": 0.82
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.7337,
+      "sharpness": 6.6965,
+      "vertical_bounce": 0.1186,
+      "spatial_spread": 0.6501,
+      "upper_body_ratio": 0.7042,
+      "foot_stability": 0.8525,
+      "mean_jerk": 294.6,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.1967,
+      0.5082,
+      0.6885
+    ],
+    "tags": [
+      "krump",
+      "explosive",
+      "aggressive",
+      "powerful",
+      "heavy",
+      "intense",
+      "sharp",
+      "stomps"
+    ],
+    "caption": "Krump dance clip (116 BPM): krump dance with explosive aggressive chest pops, heavy stomps, powerful forceful arm swings, and raw intense impact. Kinematics: low-energy relaxed chill, clean rhythmic accents, strong bouncy vertical groove, compact tight minimalist frame, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_29_gKR_mKR1",
+    "index": 29,
+    "source_file": "gKR_sBM_cAll_d29_mKR1_ch02",
+    "genre_code": "gKR",
+    "genre_name": "Krump",
+    "music_id": "mKR1",
+    "dancer_id": "d29",
+    "native_bpm": 92.0,
+    "num_frames": 78,
+    "duration_sec": 2.6,
+    "features": {
+      "energy": 0.3028,
+      "sharpness": 0.4806,
+      "bounce": 0.9151,
+      "spread": 0.3442,
+      "upper_ratio": 0.5302,
+      "foot_stability": 0.493
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.9004,
+      "sharpness": 7.3375,
+      "vertical_bounce": 0.1235,
+      "spatial_spread": 0.6501,
+      "upper_body_ratio": 0.6216,
+      "foot_stability": 0.5844,
+      "mean_jerk": 527.42,
+      "num_kinematic_beats": 7
+    },
+    "accent_phases": [
+      0.0909,
+      0.1948,
+      0.3117,
+      0.4805,
+      0.6104,
+      0.7143,
+      0.8442
+    ],
+    "tags": [
+      "krump",
+      "explosive",
+      "aggressive",
+      "powerful",
+      "heavy",
+      "intense",
+      "sharp",
+      "stomps"
+    ],
+    "caption": "Krump dance clip (92 BPM): krump dance with explosive aggressive chest pops, heavy stomps, powerful forceful arm swings, and raw intense impact. Kinematics: low-energy relaxed chill, clean rhythmic accents, strong bouncy vertical groove, compact tight minimalist frame, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_30_gKR_mKR4",
+    "index": 30,
+    "source_file": "gKR_sBM_cAll_d30_mKR4_ch01",
+    "genre_code": "gKR",
+    "genre_name": "Krump",
+    "music_id": "mKR4",
+    "dancer_id": "d30",
+    "native_bpm": 116.0,
+    "num_frames": 62,
+    "duration_sec": 2.0667,
+    "features": {
+      "energy": 0.4056,
+      "sharpness": 0.5787,
+      "bounce": 1.0,
+      "spread": 0.4113,
+      "upper_ratio": 0.2882,
+      "foot_stability": 0.48
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.0499,
+      "sharpness": 8.0198,
+      "vertical_bounce": 0.1376,
+      "spatial_spread": 0.6648,
+      "upper_body_ratio": 0.5292,
+      "foot_stability": 0.5738,
+      "mean_jerk": 418.94,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.1148,
+      0.3279,
+      0.5902,
+      0.8197
+    ],
+    "tags": [
+      "krump",
+      "explosive",
+      "aggressive",
+      "powerful",
+      "heavy",
+      "intense",
+      "sharp",
+      "stomps"
+    ],
+    "caption": "Krump dance clip (116 BPM): krump dance with explosive aggressive chest pops, heavy stomps, powerful forceful arm swings, and raw intense impact. Kinematics: moderate-energy, clean rhythmic accents, strong bouncy vertical groove, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_31_gKR_mKR0",
+    "index": 31,
+    "source_file": "gKR_sBM_cAll_d29_mKR0_ch01",
+    "genre_code": "gKR",
+    "genre_name": "Krump",
+    "music_id": "mKR0",
+    "dancer_id": "d29",
+    "native_bpm": 84.0,
+    "num_frames": 86,
+    "duration_sec": 2.8667,
+    "features": {
+      "energy": 0.2793,
+      "sharpness": 0.8602,
+      "bounce": 0.3408,
+      "spread": 0.8139,
+      "upper_ratio": 0.3404,
+      "foot_stability": 0.8134
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8664,
+      "sharpness": 9.9776,
+      "vertical_bounce": 0.0518,
+      "spatial_spread": 0.7528,
+      "upper_body_ratio": 0.5491,
+      "foot_stability": 0.8471,
+      "mean_jerk": 378.03,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.2235,
+      0.4353,
+      0.6235,
+      0.7765,
+      0.9529
+    ],
+    "tags": [
+      "krump",
+      "explosive",
+      "aggressive",
+      "powerful",
+      "heavy",
+      "intense",
+      "sharp",
+      "stomps"
+    ],
+    "caption": "Krump dance clip (84 BPM): krump dance with explosive aggressive chest pops, heavy stomps, powerful forceful arm swings, and raw intense impact. Kinematics: low-energy relaxed chill, very sharp crisp staccato accents, level poised glide, wide expansive arm and leg reach, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_32_gLH_mLH0",
+    "index": 32,
+    "source_file": "gLH_sBM_cAll_d16_mLH0_ch02",
+    "genre_code": "gLH",
+    "genre_name": "LA Hip-hop",
+    "music_id": "mLH0",
+    "dancer_id": "d16",
+    "native_bpm": 88.0,
+    "num_frames": 82,
+    "duration_sec": 2.7333,
+    "features": {
+      "energy": 0.234,
+      "sharpness": 0.0874,
+      "bounce": 0.2776,
+      "spread": 0.0272,
+      "upper_ratio": 0.1244,
+      "foot_stability": 0.6988
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8006,
+      "sharpness": 4.6019,
+      "vertical_bounce": 0.044,
+      "spatial_spread": 0.5809,
+      "upper_body_ratio": 0.4666,
+      "foot_stability": 0.7531,
+      "mean_jerk": 179.73,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.4444,
+      0.7037,
+      0.8519
+    ],
+    "tags": [
+      "hip-hop",
+      "urban",
+      "swag",
+      "choreography",
+      "stylish",
+      "groove",
+      "lazy",
+      "smooth"
+    ],
+    "caption": "LA Hip-hop dance clip (88 BPM): LA urban hip-hop choreography with expressive upper-body accents, smooth swag transitions, confident groove, and stylish hits. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_33_gLH_mLH0",
+    "index": 33,
+    "source_file": "gLH_sBM_cAll_d17_mLH0_ch02",
+    "genre_code": "gLH",
+    "genre_name": "LA Hip-hop",
+    "music_id": "mLH0",
+    "dancer_id": "d17",
+    "native_bpm": 88.0,
+    "num_frames": 82,
+    "duration_sec": 2.7333,
+    "features": {
+      "energy": 0.3568,
+      "sharpness": 0.2936,
+      "bounce": 0.4778,
+      "spread": 0.0821,
+      "upper_ratio": 0.3302,
+      "foot_stability": 0.4427
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.979,
+      "sharpness": 6.0367,
+      "vertical_bounce": 0.069,
+      "spatial_spread": 0.5929,
+      "upper_body_ratio": 0.5452,
+      "foot_stability": 0.5432,
+      "mean_jerk": 208.55,
+      "num_kinematic_beats": 6
+    },
+    "accent_phases": [
+      0.0617,
+      0.1975,
+      0.3457,
+      0.5802,
+      0.716,
+      0.8642
+    ],
+    "tags": [
+      "hip-hop",
+      "urban",
+      "swag",
+      "choreography",
+      "stylish",
+      "groove",
+      "lazy",
+      "smooth"
+    ],
+    "caption": "LA Hip-hop dance clip (88 BPM): LA urban hip-hop choreography with expressive upper-body accents, smooth swag transitions, confident groove, and stylish hits. Kinematics: moderate-energy, soft smooth legato flow, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_34_gLH_mLH3",
+    "index": 34,
+    "source_file": "gLH_sBM_cAll_d18_mLH3_ch01",
+    "genre_code": "gLH",
+    "genre_name": "LA Hip-hop",
+    "music_id": "mLH3",
+    "dancer_id": "d18",
+    "native_bpm": 112.0,
+    "num_frames": 64,
+    "duration_sec": 2.1333,
+    "features": {
+      "energy": 0.4111,
+      "sharpness": 0.3133,
+      "bounce": 0.397,
+      "spread": 0.3412,
+      "upper_ratio": 0.2321,
+      "foot_stability": 0.2641
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.0577,
+      "sharpness": 6.1736,
+      "vertical_bounce": 0.0589,
+      "spatial_spread": 0.6495,
+      "upper_body_ratio": 0.5077,
+      "foot_stability": 0.3968,
+      "mean_jerk": 287.2,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.3651,
+      0.5238,
+      0.873
+    ],
+    "tags": [
+      "hip-hop",
+      "urban",
+      "swag",
+      "choreography",
+      "stylish",
+      "groove",
+      "lazy",
+      "smooth"
+    ],
+    "caption": "LA Hip-hop dance clip (112 BPM): LA urban hip-hop choreography with expressive upper-body accents, smooth swag transitions, confident groove, and stylish hits. Kinematics: moderate-energy, soft smooth legato flow, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_35_gLH_mLH2",
+    "index": 35,
+    "source_file": "gLH_sBM_cAll_d18_mLH2_ch01",
+    "genre_code": "gLH",
+    "genre_name": "LA Hip-hop",
+    "music_id": "mLH2",
+    "dancer_id": "d18",
+    "native_bpm": 104.0,
+    "num_frames": 69,
+    "duration_sec": 2.3,
+    "features": {
+      "energy": 0.4708,
+      "sharpness": 0.3661,
+      "bounce": 0.486,
+      "spread": 0.2929,
+      "upper_ratio": 0.2324,
+      "foot_stability": 0.3003
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.1445,
+      "sharpness": 6.5409,
+      "vertical_bounce": 0.07,
+      "spatial_spread": 0.6389,
+      "upper_body_ratio": 0.5079,
+      "foot_stability": 0.4265,
+      "mean_jerk": 288.36,
+      "num_kinematic_beats": 2
+    },
+    "accent_phases": [
+      0.3971,
+      0.8382
+    ],
+    "tags": [
+      "hip-hop",
+      "urban",
+      "swag",
+      "choreography",
+      "stylish",
+      "groove",
+      "lazy",
+      "smooth"
+    ],
+    "caption": "LA Hip-hop dance clip (104 BPM): LA urban hip-hop choreography with expressive upper-body accents, smooth swag transitions, confident groove, and stylish hits. Kinematics: moderate-energy, soft smooth legato flow, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_36_gLH_mLH2",
+    "index": 36,
+    "source_file": "gLH_sBM_cAll_d16_mLH2_ch02",
+    "genre_code": "gLH",
+    "genre_name": "LA Hip-hop",
+    "music_id": "mLH2",
+    "dancer_id": "d16",
+    "native_bpm": 104.0,
+    "num_frames": 69,
+    "duration_sec": 2.3,
+    "features": {
+      "energy": 0.4096,
+      "sharpness": 0.4709,
+      "bounce": 0.3359,
+      "spread": 0.2462,
+      "upper_ratio": 0.1743,
+      "foot_stability": 0.4079
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.0556,
+      "sharpness": 7.2697,
+      "vertical_bounce": 0.0512,
+      "spatial_spread": 0.6287,
+      "upper_body_ratio": 0.4857,
+      "foot_stability": 0.5147,
+      "mean_jerk": 443.75,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2794,
+      0.4265,
+      0.7206
+    ],
+    "tags": [
+      "hip-hop",
+      "urban",
+      "swag",
+      "choreography",
+      "stylish",
+      "groove",
+      "lazy",
+      "smooth"
+    ],
+    "caption": "LA Hip-hop dance clip (104 BPM): LA urban hip-hop choreography with expressive upper-body accents, smooth swag transitions, confident groove, and stylish hits. Kinematics: moderate-energy, clean rhythmic accents, level poised glide, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_37_gLH_mLH1",
+    "index": 37,
+    "source_file": "gLH_sBM_cAll_d16_mLH1_ch01",
+    "genre_code": "gLH",
+    "genre_name": "LA Hip-hop",
+    "music_id": "mLH1",
+    "dancer_id": "d16",
+    "native_bpm": 95.0,
+    "num_frames": 76,
+    "duration_sec": 2.5333,
+    "features": {
+      "energy": 0.5093,
+      "sharpness": 0.4972,
+      "bounce": 0.4473,
+      "spread": 0.2514,
+      "upper_ratio": 0.1894,
+      "foot_stability": 0.2842
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.2004,
+      "sharpness": 7.4527,
+      "vertical_bounce": 0.0651,
+      "spatial_spread": 0.6299,
+      "upper_body_ratio": 0.4914,
+      "foot_stability": 0.4133,
+      "mean_jerk": 448.68,
+      "num_kinematic_beats": 7
+    },
+    "accent_phases": [
+      0.12,
+      0.2267,
+      0.3733,
+      0.4933,
+      0.64,
+      0.76,
+      0.8933
+    ],
+    "tags": [
+      "hip-hop",
+      "urban",
+      "swag",
+      "choreography",
+      "stylish",
+      "groove",
+      "lazy",
+      "smooth"
+    ],
+    "caption": "LA Hip-hop dance clip (95 BPM): LA urban hip-hop choreography with expressive upper-body accents, smooth swag transitions, confident groove, and stylish hits. Kinematics: moderate-energy, clean rhythmic accents, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_38_gLH_mLH1",
+    "index": 38,
+    "source_file": "gLH_sBM_cAll_d17_mLH1_ch01",
+    "genre_code": "gLH",
+    "genre_name": "LA Hip-hop",
+    "music_id": "mLH1",
+    "dancer_id": "d17",
+    "native_bpm": 95.0,
+    "num_frames": 76,
+    "duration_sec": 2.5333,
+    "features": {
+      "energy": 0.705,
+      "sharpness": 0.554,
+      "bounce": 1.0,
+      "spread": 0.3314,
+      "upper_ratio": 0.347,
+      "foot_stability": 0.1541
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.4846,
+      "sharpness": 7.8477,
+      "vertical_bounce": 0.1353,
+      "spatial_spread": 0.6474,
+      "upper_body_ratio": 0.5516,
+      "foot_stability": 0.3067,
+      "mean_jerk": 405.6,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.2267,
+      0.36,
+      0.5067,
+      0.7467,
+      0.88
+    ],
+    "tags": [
+      "hip-hop",
+      "urban",
+      "swag",
+      "choreography",
+      "stylish",
+      "groove",
+      "lazy",
+      "smooth"
+    ],
+    "caption": "LA Hip-hop dance clip (95 BPM): LA urban hip-hop choreography with expressive upper-body accents, smooth swag transitions, confident groove, and stylish hits. Kinematics: moderate-energy, clean rhythmic accents, strong bouncy vertical groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_39_gLH_mLH3",
+    "index": 39,
+    "source_file": "gLH_sBM_cAll_d16_mLH3_ch01",
+    "genre_code": "gLH",
+    "genre_name": "LA Hip-hop",
+    "music_id": "mLH3",
+    "dancer_id": "d16",
+    "native_bpm": 112.0,
+    "num_frames": 64,
+    "duration_sec": 2.1333,
+    "features": {
+      "energy": 0.7071,
+      "sharpness": 0.7918,
+      "bounce": 0.4581,
+      "spread": 0.5025,
+      "upper_ratio": 0.2513,
+      "foot_stability": 0.1866
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.4876,
+      "sharpness": 9.5023,
+      "vertical_bounce": 0.0665,
+      "spatial_spread": 0.6848,
+      "upper_body_ratio": 0.5151,
+      "foot_stability": 0.3333,
+      "mean_jerk": 759.8,
+      "num_kinematic_beats": 6
+    },
+    "accent_phases": [
+      0.0794,
+      0.254,
+      0.381,
+      0.5079,
+      0.7619,
+      0.9048
+    ],
+    "tags": [
+      "hip-hop",
+      "urban",
+      "swag",
+      "choreography",
+      "stylish",
+      "groove",
+      "lazy",
+      "smooth"
+    ],
+    "caption": "LA Hip-hop dance clip (112 BPM): LA urban hip-hop choreography with expressive upper-body accents, smooth swag transitions, confident groove, and stylish hits. Kinematics: moderate-energy, very sharp crisp staccato accents, steady subtle groove, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_40_gLO_mLO3",
+    "index": 40,
+    "source_file": "gLO_sBM_cAll_d13_mLO3_ch02",
+    "genre_code": "gLO",
+    "genre_name": "Lock",
+    "music_id": "mLO3",
+    "dancer_id": "d13",
+    "native_bpm": 115.0,
+    "num_frames": 63,
+    "duration_sec": 2.1,
+    "features": {
+      "energy": 0.0006,
+      "sharpness": 0.0665,
+      "bounce": 0.2999,
+      "spread": 0.1554,
+      "upper_ratio": 0.5293,
+      "foot_stability": 1.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.4617,
+      "sharpness": 4.4567,
+      "vertical_bounce": 0.0467,
+      "spatial_spread": 0.6089,
+      "upper_body_ratio": 0.6212,
+      "foot_stability": 1.0,
+      "mean_jerk": 149.07,
+      "num_kinematic_beats": 6
+    },
+    "accent_phases": [
+      0.0645,
+      0.1935,
+      0.371,
+      0.6129,
+      0.7419,
+      0.8871
+    ],
+    "tags": [
+      "locking",
+      "funky",
+      "snappy",
+      "sharp",
+      "playful",
+      "bouncy",
+      "crisp",
+      "energetic"
+    ],
+    "caption": "Lock dance clip (115 BPM): locking dance with snappy wrist twirls, crisp emphatic stops, funky bouncy grooves, and playful sharp accents. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, compact tight minimalist frame, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_41_gLO_mLO0",
+    "index": 41,
+    "source_file": "gLO_sBM_cAll_d14_mLO0_ch01",
+    "genre_code": "gLO",
+    "genre_name": "Lock",
+    "music_id": "mLO0",
+    "dancer_id": "d14",
+    "native_bpm": 95.0,
+    "num_frames": 76,
+    "duration_sec": 2.5333,
+    "features": {
+      "energy": 0.1791,
+      "sharpness": 0.458,
+      "bounce": 1.0,
+      "spread": 0.0447,
+      "upper_ratio": 0.7941,
+      "foot_stability": 0.6909
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.721,
+      "sharpness": 7.1797,
+      "vertical_bounce": 0.2247,
+      "spatial_spread": 0.5847,
+      "upper_body_ratio": 0.7223,
+      "foot_stability": 0.7467,
+      "mean_jerk": 215.81,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.1067,
+      0.2267,
+      0.5467,
+      0.8133,
+      0.9333
+    ],
+    "tags": [
+      "locking",
+      "funky",
+      "snappy",
+      "sharp",
+      "playful",
+      "bouncy",
+      "crisp",
+      "energetic"
+    ],
+    "caption": "Lock dance clip (95 BPM): locking dance with snappy wrist twirls, crisp emphatic stops, funky bouncy grooves, and playful sharp accents. Kinematics: low-energy relaxed chill, clean rhythmic accents, strong bouncy vertical groove, compact tight minimalist frame, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_42_gLO_mLO0",
+    "index": 42,
+    "source_file": "gLO_sBM_cAll_d14_mLO0_ch02",
+    "genre_code": "gLO",
+    "genre_name": "Lock",
+    "music_id": "mLO0",
+    "dancer_id": "d14",
+    "native_bpm": 95.0,
+    "num_frames": 76,
+    "duration_sec": 2.5333,
+    "features": {
+      "energy": 0.1665,
+      "sharpness": 0.474,
+      "bounce": 0.2555,
+      "spread": 0.5221,
+      "upper_ratio": 0.6675,
+      "foot_stability": 0.9187
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.7025,
+      "sharpness": 7.291,
+      "vertical_bounce": 0.0412,
+      "spatial_spread": 0.689,
+      "upper_body_ratio": 0.674,
+      "foot_stability": 0.9333,
+      "mean_jerk": 236.87,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.24,
+      0.5467,
+      0.7867
+    ],
+    "tags": [
+      "locking",
+      "funky",
+      "snappy",
+      "sharp",
+      "playful",
+      "bouncy",
+      "crisp",
+      "energetic"
+    ],
+    "caption": "Lock dance clip (95 BPM): locking dance with snappy wrist twirls, crisp emphatic stops, funky bouncy grooves, and playful sharp accents. Kinematics: low-energy relaxed chill, clean rhythmic accents, level poised glide, balanced medium stance, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_43_gLO_mLO1",
+    "index": 43,
+    "source_file": "gLO_sBM_cAll_d14_mLO1_ch01",
+    "genre_code": "gLO",
+    "genre_name": "Lock",
+    "music_id": "mLO1",
+    "dancer_id": "d14",
+    "native_bpm": 102.0,
+    "num_frames": 71,
+    "duration_sec": 2.3667,
+    "features": {
+      "energy": 0.2337,
+      "sharpness": 0.5258,
+      "bounce": 0.648,
+      "spread": 0.0,
+      "upper_ratio": 0.4135,
+      "foot_stability": 0.7908
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8002,
+      "sharpness": 7.6519,
+      "vertical_bounce": 0.0902,
+      "spatial_spread": 0.574,
+      "upper_body_ratio": 0.577,
+      "foot_stability": 0.8286,
+      "mean_jerk": 308.87,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.1571,
+      0.2714,
+      0.5429,
+      0.7143,
+      0.9286
+    ],
+    "tags": [
+      "locking",
+      "funky",
+      "snappy",
+      "sharp",
+      "playful",
+      "bouncy",
+      "crisp",
+      "energetic"
+    ],
+    "caption": "Lock dance clip (102 BPM): locking dance with snappy wrist twirls, crisp emphatic stops, funky bouncy grooves, and playful sharp accents. Kinematics: low-energy relaxed chill, clean rhythmic accents, steady subtle groove, compact tight minimalist frame, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_44_gLO_mLO1",
+    "index": 44,
+    "source_file": "gLO_sBM_cAll_d14_mLO1_ch02",
+    "genre_code": "gLO",
+    "genre_name": "Lock",
+    "music_id": "mLO1",
+    "dancer_id": "d14",
+    "native_bpm": 102.0,
+    "num_frames": 71,
+    "duration_sec": 2.3667,
+    "features": {
+      "energy": 0.1994,
+      "sharpness": 0.5294,
+      "bounce": 0.9344,
+      "spread": 0.3658,
+      "upper_ratio": 0.5755,
+      "foot_stability": 0.6514
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.7504,
+      "sharpness": 7.6764,
+      "vertical_bounce": 0.1259,
+      "spatial_spread": 0.6549,
+      "upper_body_ratio": 0.6389,
+      "foot_stability": 0.7143,
+      "mean_jerk": 312.91,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2714,
+      0.5286,
+      0.8
+    ],
+    "tags": [
+      "locking",
+      "funky",
+      "snappy",
+      "sharp",
+      "playful",
+      "bouncy",
+      "crisp",
+      "energetic"
+    ],
+    "caption": "Lock dance clip (102 BPM): locking dance with snappy wrist twirls, crisp emphatic stops, funky bouncy grooves, and playful sharp accents. Kinematics: low-energy relaxed chill, clean rhythmic accents, strong bouncy vertical groove, balanced medium stance, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_45_gLO_mLO4",
+    "index": 45,
+    "source_file": "gLO_sBM_cAll_d14_mLO4_ch01",
+    "genre_code": "gLO",
+    "genre_name": "Lock",
+    "music_id": "mLO4",
+    "dancer_id": "d14",
+    "native_bpm": 122.0,
+    "num_frames": 59,
+    "duration_sec": 1.9667,
+    "features": {
+      "energy": 0.0215,
+      "sharpness": 0.2227,
+      "bounce": 0.1037,
+      "spread": 0.2262,
+      "upper_ratio": 0.8035,
+      "foot_stability": 0.9369
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.492,
+      "sharpness": 5.5434,
+      "vertical_bounce": 0.0223,
+      "spatial_spread": 0.6244,
+      "upper_body_ratio": 0.7259,
+      "foot_stability": 0.9483,
+      "mean_jerk": 161.72,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.2069,
+      0.4138,
+      0.6897,
+      0.8621
+    ],
+    "tags": [
+      "locking",
+      "funky",
+      "snappy",
+      "sharp",
+      "playful",
+      "bouncy",
+      "crisp",
+      "energetic"
+    ],
+    "caption": "Lock dance clip (122 BPM): locking dance with snappy wrist twirls, crisp emphatic stops, funky bouncy grooves, and playful sharp accents. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, compact tight minimalist frame, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_46_gLO_mLO4",
+    "index": 46,
+    "source_file": "gLO_sBM_cAll_d14_mLO4_ch02",
+    "genre_code": "gLO",
+    "genre_name": "Lock",
+    "music_id": "mLO4",
+    "dancer_id": "d14",
+    "native_bpm": 122.0,
+    "num_frames": 59,
+    "duration_sec": 1.9667,
+    "features": {
+      "energy": 0.0,
+      "sharpness": 0.0102,
+      "bounce": 0.3554,
+      "spread": 0.3485,
+      "upper_ratio": 0.7636,
+      "foot_stability": 1.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.4186,
+      "sharpness": 4.0646,
+      "vertical_bounce": 0.0537,
+      "spatial_spread": 0.6511,
+      "upper_body_ratio": 0.7107,
+      "foot_stability": 1.0,
+      "mean_jerk": 88.75,
+      "num_kinematic_beats": 2
+    },
+    "accent_phases": [
+      0.4828,
+      0.6724
+    ],
+    "tags": [
+      "locking",
+      "funky",
+      "snappy",
+      "sharp",
+      "playful",
+      "bouncy",
+      "crisp",
+      "energetic"
+    ],
+    "caption": "Lock dance clip (122 BPM): locking dance with snappy wrist twirls, crisp emphatic stops, funky bouncy grooves, and playful sharp accents. Kinematics: low-energy relaxed chill, soft smooth legato flow, steady subtle groove, compact tight minimalist frame, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_47_gLO_mLO5",
+    "index": 47,
+    "source_file": "gLO_sBM_cAll_d14_mLO5_ch02",
+    "genre_code": "gLO",
+    "genre_name": "Lock",
+    "music_id": "mLO5",
+    "dancer_id": "d14",
+    "native_bpm": 128.0,
+    "num_frames": 56,
+    "duration_sec": 1.8667,
+    "features": {
+      "energy": 0.0041,
+      "sharpness": 0.0963,
+      "bounce": 0.1394,
+      "spread": 0.3262,
+      "upper_ratio": 0.5436,
+      "foot_stability": 0.9556
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.4667,
+      "sharpness": 4.6638,
+      "vertical_bounce": 0.0267,
+      "spatial_spread": 0.6462,
+      "upper_body_ratio": 0.6267,
+      "foot_stability": 0.9636,
+      "mean_jerk": 144.31,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2545,
+      0.5091,
+      0.7636
+    ],
+    "tags": [
+      "locking",
+      "funky",
+      "snappy",
+      "sharp",
+      "playful",
+      "bouncy",
+      "crisp",
+      "energetic"
+    ],
+    "caption": "Lock dance clip (128 BPM): locking dance with snappy wrist twirls, crisp emphatic stops, funky bouncy grooves, and playful sharp accents. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, compact tight minimalist frame, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_48_gMH_mMH2",
+    "index": 48,
+    "source_file": "gMH_sBM_cAll_d24_mMH2_ch02",
+    "genre_code": "gMH",
+    "genre_name": "Middle Hip-hop",
+    "music_id": "mMH2",
+    "dancer_id": "d24",
+    "native_bpm": 98.0,
+    "num_frames": 73,
+    "duration_sec": 2.4333,
+    "features": {
+      "energy": 0.2614,
+      "sharpness": 0.2286,
+      "bounce": 0.4003,
+      "spread": 0.1697,
+      "upper_ratio": 0.3518,
+      "foot_stability": 0.8644
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8404,
+      "sharpness": 5.5842,
+      "vertical_bounce": 0.0593,
+      "spatial_spread": 0.612,
+      "upper_body_ratio": 0.5535,
+      "foot_stability": 0.8889,
+      "mean_jerk": 229.25,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.1111,
+      0.2222,
+      0.5972,
+      0.7222,
+      0.8472
+    ],
+    "tags": [
+      "hip-hop",
+      "lazy",
+      "relaxed",
+      "groove",
+      "bounce",
+      "laid-back",
+      "chill",
+      "grounded"
+    ],
+    "caption": "Middle Hip-hop dance clip (98 BPM): old-school middle hip-hop groove with relaxed down-bounce, laid-back shoulder rock, steady pocket rhythm, and grounded knees. Kinematics: low-energy relaxed chill, soft smooth legato flow, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_49_gMH_mMH1",
+    "index": 49,
+    "source_file": "gMH_sBM_cAll_d22_mMH1_ch02",
+    "genre_code": "gMH",
+    "genre_name": "Middle Hip-hop",
+    "music_id": "mMH1",
+    "dancer_id": "d22",
+    "native_bpm": 92.0,
+    "num_frames": 78,
+    "duration_sec": 2.6,
+    "features": {
+      "energy": 0.3019,
+      "sharpness": 0.3238,
+      "bounce": 0.4629,
+      "spread": 0.3279,
+      "upper_ratio": 0.3433,
+      "foot_stability": 0.6356
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8992,
+      "sharpness": 6.2465,
+      "vertical_bounce": 0.0671,
+      "spatial_spread": 0.6466,
+      "upper_body_ratio": 0.5502,
+      "foot_stability": 0.7013,
+      "mean_jerk": 297.24,
+      "num_kinematic_beats": 6
+    },
+    "accent_phases": [
+      0.2208,
+      0.3636,
+      0.5195,
+      0.6364,
+      0.7662,
+      0.8831
+    ],
+    "tags": [
+      "hip-hop",
+      "lazy",
+      "relaxed",
+      "groove",
+      "bounce",
+      "laid-back",
+      "chill",
+      "grounded"
+    ],
+    "caption": "Middle Hip-hop dance clip (92 BPM): old-school middle hip-hop groove with relaxed down-bounce, laid-back shoulder rock, steady pocket rhythm, and grounded knees. Kinematics: low-energy relaxed chill, soft smooth legato flow, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_50_gMH_mMH4",
+    "index": 50,
+    "source_file": "gMH_sBM_cAll_d23_mMH4_ch02",
+    "genre_code": "gMH",
+    "genre_name": "Middle Hip-hop",
+    "music_id": "mMH4",
+    "dancer_id": "d23",
+    "native_bpm": 114.0,
+    "num_frames": 63,
+    "duration_sec": 2.1,
+    "features": {
+      "energy": 0.3213,
+      "sharpness": 0.3747,
+      "bounce": 0.2124,
+      "spread": 0.0534,
+      "upper_ratio": 0.15,
+      "foot_stability": 0.7048
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.9274,
+      "sharpness": 6.6002,
+      "vertical_bounce": 0.0358,
+      "spatial_spread": 0.5866,
+      "upper_body_ratio": 0.4764,
+      "foot_stability": 0.7581,
+      "mean_jerk": 321.18,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.2097,
+      0.4355,
+      0.5645,
+      0.7258,
+      0.9355
+    ],
+    "tags": [
+      "hip-hop",
+      "lazy",
+      "relaxed",
+      "groove",
+      "bounce",
+      "laid-back",
+      "chill",
+      "grounded"
+    ],
+    "caption": "Middle Hip-hop dance clip (114 BPM): old-school middle hip-hop groove with relaxed down-bounce, laid-back shoulder rock, steady pocket rhythm, and grounded knees. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_51_gMH_mMH0",
+    "index": 51,
+    "source_file": "gMH_sBM_cAll_d22_mMH0_ch01",
+    "genre_code": "gMH",
+    "genre_name": "Middle Hip-hop",
+    "music_id": "mMH0",
+    "dancer_id": "d22",
+    "native_bpm": 85.0,
+    "num_frames": 85,
+    "duration_sec": 2.8333,
+    "features": {
+      "energy": 0.4833,
+      "sharpness": 0.397,
+      "bounce": 0.4017,
+      "spread": 0.5363,
+      "upper_ratio": 0.1273,
+      "foot_stability": 0.1866
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.1626,
+      "sharpness": 6.7555,
+      "vertical_bounce": 0.0594,
+      "spatial_spread": 0.6921,
+      "upper_body_ratio": 0.4677,
+      "foot_stability": 0.3333,
+      "mean_jerk": 436.41,
+      "num_kinematic_beats": 7
+    },
+    "accent_phases": [
+      0.0476,
+      0.1905,
+      0.3333,
+      0.4643,
+      0.5952,
+      0.7381,
+      0.869
+    ],
+    "tags": [
+      "hip-hop",
+      "lazy",
+      "relaxed",
+      "groove",
+      "bounce",
+      "laid-back",
+      "chill",
+      "grounded"
+    ],
+    "caption": "Middle Hip-hop dance clip (85 BPM): old-school middle hip-hop groove with relaxed down-bounce, laid-back shoulder rock, steady pocket rhythm, and grounded knees. Kinematics: moderate-energy, clean rhythmic accents, steady subtle groove, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_52_gMH_mMH5",
+    "index": 52,
+    "source_file": "gMH_sBM_cAll_d23_mMH5_ch02",
+    "genre_code": "gMH",
+    "genre_name": "Middle Hip-hop",
+    "music_id": "mMH5",
+    "dancer_id": "d23",
+    "native_bpm": 122.0,
+    "num_frames": 59,
+    "duration_sec": 1.9667,
+    "features": {
+      "energy": 0.4184,
+      "sharpness": 0.4613,
+      "bounce": 0.3846,
+      "spread": 0.2295,
+      "upper_ratio": 0.2339,
+      "foot_stability": 0.7265
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.0684,
+      "sharpness": 7.2026,
+      "vertical_bounce": 0.0573,
+      "spatial_spread": 0.6251,
+      "upper_body_ratio": 0.5084,
+      "foot_stability": 0.7759,
+      "mean_jerk": 327.18,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.1897,
+      0.3966,
+      0.8966
+    ],
+    "tags": [
+      "hip-hop",
+      "lazy",
+      "relaxed",
+      "groove",
+      "bounce",
+      "laid-back",
+      "chill",
+      "grounded"
+    ],
+    "caption": "Middle Hip-hop dance clip (122 BPM): old-school middle hip-hop groove with relaxed down-bounce, laid-back shoulder rock, steady pocket rhythm, and grounded knees. Kinematics: moderate-energy, clean rhythmic accents, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_53_gMH_mMH2",
+    "index": 53,
+    "source_file": "gMH_sBM_cAll_d22_mMH2_ch02",
+    "genre_code": "gMH",
+    "genre_name": "Middle Hip-hop",
+    "music_id": "mMH2",
+    "dancer_id": "d22",
+    "native_bpm": 98.0,
+    "num_frames": 73,
+    "duration_sec": 2.4333,
+    "features": {
+      "energy": 0.4076,
+      "sharpness": 0.5335,
+      "bounce": 0.4047,
+      "spread": 0.3038,
+      "upper_ratio": 0.3318,
+      "foot_stability": 0.5255
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.0527,
+      "sharpness": 7.7053,
+      "vertical_bounce": 0.0598,
+      "spatial_spread": 0.6413,
+      "upper_body_ratio": 0.5458,
+      "foot_stability": 0.6111,
+      "mean_jerk": 477.48,
+      "num_kinematic_beats": 7
+    },
+    "accent_phases": [
+      0.0556,
+      0.1944,
+      0.3056,
+      0.4444,
+      0.6944,
+      0.8194,
+      0.9444
+    ],
+    "tags": [
+      "hip-hop",
+      "lazy",
+      "relaxed",
+      "groove",
+      "bounce",
+      "laid-back",
+      "chill",
+      "grounded"
+    ],
+    "caption": "Middle Hip-hop dance clip (98 BPM): old-school middle hip-hop groove with relaxed down-bounce, laid-back shoulder rock, steady pocket rhythm, and grounded knees. Kinematics: moderate-energy, clean rhythmic accents, steady subtle groove, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_54_gMH_mMH1",
+    "index": 54,
+    "source_file": "gMH_sBM_cAll_d23_mMH1_ch01",
+    "genre_code": "gMH",
+    "genre_name": "Middle Hip-hop",
+    "music_id": "mMH1",
+    "dancer_id": "d23",
+    "native_bpm": 92.0,
+    "num_frames": 78,
+    "duration_sec": 2.6,
+    "features": {
+      "energy": 0.7263,
+      "sharpness": 0.6439,
+      "bounce": 0.4376,
+      "spread": 0.5568,
+      "upper_ratio": 0.1752,
+      "foot_stability": 0.0176
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.5155,
+      "sharpness": 8.4732,
+      "vertical_bounce": 0.0639,
+      "spatial_spread": 0.6966,
+      "upper_body_ratio": 0.486,
+      "foot_stability": 0.1948,
+      "mean_jerk": 603.85,
+      "num_kinematic_beats": 7
+    },
+    "accent_phases": [
+      0.0649,
+      0.2078,
+      0.3247,
+      0.4675,
+      0.5844,
+      0.7273,
+      0.8442
+    ],
+    "tags": [
+      "hip-hop",
+      "lazy",
+      "relaxed",
+      "groove",
+      "bounce",
+      "laid-back",
+      "chill",
+      "grounded"
+    ],
+    "caption": "Middle Hip-hop dance clip (92 BPM): old-school middle hip-hop groove with relaxed down-bounce, laid-back shoulder rock, steady pocket rhythm, and grounded knees. Kinematics: high-energy explosive, clean rhythmic accents, steady subtle groove, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_55_gMH_mMH5",
+    "index": 55,
+    "source_file": "gMH_sBM_cAll_d24_mMH5_ch02",
+    "genre_code": "gMH",
+    "genre_name": "Middle Hip-hop",
+    "music_id": "mMH5",
+    "dancer_id": "d24",
+    "native_bpm": 122.0,
+    "num_frames": 59,
+    "duration_sec": 1.9667,
+    "features": {
+      "energy": 0.7221,
+      "sharpness": 1.0,
+      "bounce": 0.3455,
+      "spread": 0.2556,
+      "upper_ratio": 0.4036,
+      "foot_stability": 0.3479
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.5094,
+      "sharpness": 11.1828,
+      "vertical_bounce": 0.0524,
+      "spatial_spread": 0.6308,
+      "upper_body_ratio": 0.5732,
+      "foot_stability": 0.4655,
+      "mean_jerk": 760.47,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.0862,
+      0.3448,
+      0.5517,
+      0.7931
+    ],
+    "tags": [
+      "hip-hop",
+      "lazy",
+      "relaxed",
+      "groove",
+      "bounce",
+      "laid-back",
+      "chill",
+      "grounded"
+    ],
+    "caption": "Middle Hip-hop dance clip (122 BPM): old-school middle hip-hop groove with relaxed down-bounce, laid-back shoulder rock, steady pocket rhythm, and grounded knees. Kinematics: high-energy explosive, very sharp crisp staccato accents, level poised glide, compact tight minimalist frame, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_56_gPO_mPO0",
+    "index": 56,
+    "source_file": "gPO_sBM_cAll_d10_mPO0_ch02",
+    "genre_code": "gPO",
+    "genre_name": "Pop",
+    "music_id": "mPO0",
+    "dancer_id": "d10",
+    "native_bpm": 86.0,
+    "num_frames": 84,
+    "duration_sec": 2.8,
+    "features": {
+      "energy": 0.0,
+      "sharpness": 0.0,
+      "bounce": 0.0766,
+      "spread": 0.1456,
+      "upper_ratio": 0.2867,
+      "foot_stability": 1.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.4187,
+      "sharpness": 3.9834,
+      "vertical_bounce": 0.0189,
+      "spatial_spread": 0.6067,
+      "upper_body_ratio": 0.5286,
+      "foot_stability": 1.0,
+      "mean_jerk": 55.4,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2892,
+      0.5422,
+      0.7831
+    ],
+    "tags": [
+      "popping",
+      "sharp",
+      "crisp",
+      "robotic",
+      "hits",
+      "staccato",
+      "precise",
+      "isolations"
+    ],
+    "caption": "Pop dance clip (86 BPM): popping dance with sharp muscle hits, crisp robotic isolations, staccato freezes, and tight angular arm geometry. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, compact tight minimalist frame, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_57_gPO_mPO4",
+    "index": 57,
+    "source_file": "gPO_sBM_cAll_d11_mPO4_ch01",
+    "genre_code": "gPO",
+    "genre_name": "Pop",
+    "music_id": "mPO4",
+    "dancer_id": "d11",
+    "native_bpm": 112.0,
+    "num_frames": 64,
+    "duration_sec": 2.1333,
+    "features": {
+      "energy": 0.0,
+      "sharpness": 0.1055,
+      "bounce": 0.0,
+      "spread": 0.4506,
+      "upper_ratio": 0.7932,
+      "foot_stability": 1.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.4607,
+      "sharpness": 4.7275,
+      "vertical_bounce": 0.0065,
+      "spatial_spread": 0.6734,
+      "upper_body_ratio": 0.722,
+      "foot_stability": 1.0,
+      "mean_jerk": 66.06,
+      "num_kinematic_beats": 2
+    },
+    "accent_phases": [
+      0.2857,
+      0.7619
+    ],
+    "tags": [
+      "popping",
+      "sharp",
+      "crisp",
+      "robotic",
+      "hits",
+      "staccato",
+      "precise",
+      "isolations"
+    ],
+    "caption": "Pop dance clip (112 BPM): popping dance with sharp muscle hits, crisp robotic isolations, staccato freezes, and tight angular arm geometry. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, balanced medium stance, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_58_gPO_mPO5",
+    "index": 58,
+    "source_file": "gPO_sBM_cAll_d11_mPO5_ch01",
+    "genre_code": "gPO",
+    "genre_name": "Pop",
+    "music_id": "mPO5",
+    "dancer_id": "d11",
+    "native_bpm": 120.0,
+    "num_frames": 60,
+    "duration_sec": 2.0,
+    "features": {
+      "energy": 0.0943,
+      "sharpness": 0.1356,
+      "bounce": 0.089,
+      "spread": 0.4481,
+      "upper_ratio": 0.7346,
+      "foot_stability": 0.9793
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.5978,
+      "sharpness": 4.9371,
+      "vertical_bounce": 0.0204,
+      "spatial_spread": 0.6729,
+      "upper_body_ratio": 0.6996,
+      "foot_stability": 0.9831,
+      "mean_jerk": 131.53,
+      "num_kinematic_beats": 2
+    },
+    "accent_phases": [
+      0.2203,
+      0.6949
+    ],
+    "tags": [
+      "popping",
+      "sharp",
+      "crisp",
+      "robotic",
+      "hits",
+      "staccato",
+      "precise",
+      "isolations"
+    ],
+    "caption": "Pop dance clip (120 BPM): popping dance with sharp muscle hits, crisp robotic isolations, staccato freezes, and tight angular arm geometry. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, balanced medium stance, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_59_gPO_mPO2",
+    "index": 59,
+    "source_file": "gPO_sBM_cAll_d12_mPO2_ch01",
+    "genre_code": "gPO",
+    "genre_name": "Pop",
+    "music_id": "mPO2",
+    "dancer_id": "d12",
+    "native_bpm": 98.0,
+    "num_frames": 73,
+    "duration_sec": 2.4333,
+    "features": {
+      "energy": 0.0791,
+      "sharpness": 0.173,
+      "bounce": 0.0,
+      "spread": 0.602,
+      "upper_ratio": 0.6187,
+      "foot_stability": 1.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.5757,
+      "sharpness": 5.1976,
+      "vertical_bounce": 0.0092,
+      "spatial_spread": 0.7065,
+      "upper_body_ratio": 0.6553,
+      "foot_stability": 1.0,
+      "mean_jerk": 116.5,
+      "num_kinematic_beats": 2
+    },
+    "accent_phases": [
+      0.2361,
+      0.7361
+    ],
+    "tags": [
+      "popping",
+      "sharp",
+      "crisp",
+      "robotic",
+      "hits",
+      "staccato",
+      "precise",
+      "isolations"
+    ],
+    "caption": "Pop dance clip (98 BPM): popping dance with sharp muscle hits, crisp robotic isolations, staccato freezes, and tight angular arm geometry. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, balanced medium stance, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_60_gPO_mPO4",
+    "index": 60,
+    "source_file": "gPO_sBM_cAll_d12_mPO4_ch01",
+    "genre_code": "gPO",
+    "genre_name": "Pop",
+    "music_id": "mPO4",
+    "dancer_id": "d12",
+    "native_bpm": 112.0,
+    "num_frames": 64,
+    "duration_sec": 2.1333,
+    "features": {
+      "energy": 0.1051,
+      "sharpness": 0.2399,
+      "bounce": 0.0274,
+      "spread": 0.6162,
+      "upper_ratio": 0.6393,
+      "foot_stability": 0.8838
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.6134,
+      "sharpness": 5.6625,
+      "vertical_bounce": 0.0127,
+      "spatial_spread": 0.7096,
+      "upper_body_ratio": 0.6632,
+      "foot_stability": 0.9048,
+      "mean_jerk": 135.11,
+      "num_kinematic_beats": 2
+    },
+    "accent_phases": [
+      0.2857,
+      0.7619
+    ],
+    "tags": [
+      "popping",
+      "sharp",
+      "crisp",
+      "robotic",
+      "hits",
+      "staccato",
+      "precise",
+      "isolations"
+    ],
+    "caption": "Pop dance clip (112 BPM): popping dance with sharp muscle hits, crisp robotic isolations, staccato freezes, and tight angular arm geometry. Kinematics: low-energy relaxed chill, soft smooth legato flow, level poised glide, balanced medium stance, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_61_gPO_mPO2",
+    "index": 61,
+    "source_file": "gPO_sBM_cAll_d12_mPO2_ch02",
+    "genre_code": "gPO",
+    "genre_name": "Pop",
+    "music_id": "mPO2",
+    "dancer_id": "d12",
+    "native_bpm": 98.0,
+    "num_frames": 73,
+    "duration_sec": 2.4333,
+    "features": {
+      "energy": 0.2622,
+      "sharpness": 0.2968,
+      "bounce": 0.3608,
+      "spread": 0.3838,
+      "upper_ratio": 0.3694,
+      "foot_stability": 0.7967
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8416,
+      "sharpness": 6.0589,
+      "vertical_bounce": 0.0543,
+      "spatial_spread": 0.6588,
+      "upper_body_ratio": 0.5602,
+      "foot_stability": 0.8333,
+      "mean_jerk": 213.74,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2639,
+      0.5139,
+      0.75
+    ],
+    "tags": [
+      "popping",
+      "sharp",
+      "crisp",
+      "robotic",
+      "hits",
+      "staccato",
+      "precise",
+      "isolations"
+    ],
+    "caption": "Pop dance clip (98 BPM): popping dance with sharp muscle hits, crisp robotic isolations, staccato freezes, and tight angular arm geometry. Kinematics: low-energy relaxed chill, soft smooth legato flow, steady subtle groove, balanced medium stance, footwork-driven lower-body rhythm."
+  },
+  {
+    "clip_id": "clip_62_gPO_mPO3",
+    "index": 62,
+    "source_file": "gPO_sBM_cAll_d12_mPO3_ch02",
+    "genre_code": "gPO",
+    "genre_name": "Pop",
+    "music_id": "mPO3",
+    "dancer_id": "d12",
+    "native_bpm": 105.0,
+    "num_frames": 69,
+    "duration_sec": 2.3,
+    "features": {
+      "energy": 0.2967,
+      "sharpness": 0.4113,
+      "bounce": 0.2635,
+      "spread": 0.3812,
+      "upper_ratio": 0.4305,
+      "foot_stability": 0.8026
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8916,
+      "sharpness": 6.8549,
+      "vertical_bounce": 0.0422,
+      "spatial_spread": 0.6582,
+      "upper_body_ratio": 0.5835,
+      "foot_stability": 0.8382,
+      "mean_jerk": 287.72,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.0735,
+      0.2794,
+      0.5147,
+      0.7647
+    ],
+    "tags": [
+      "popping",
+      "sharp",
+      "crisp",
+      "robotic",
+      "hits",
+      "staccato",
+      "precise",
+      "isolations"
+    ],
+    "caption": "Pop dance clip (105 BPM): popping dance with sharp muscle hits, crisp robotic isolations, staccato freezes, and tight angular arm geometry. Kinematics: low-energy relaxed chill, clean rhythmic accents, level poised glide, balanced medium stance, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_63_gPO_mPO5",
+    "index": 63,
+    "source_file": "gPO_sBM_cAll_d12_mPO5_ch02",
+    "genre_code": "gPO",
+    "genre_name": "Pop",
+    "music_id": "mPO5",
+    "dancer_id": "d12",
+    "native_bpm": 120.0,
+    "num_frames": 60,
+    "duration_sec": 2.0,
+    "features": {
+      "energy": 0.5207,
+      "sharpness": 0.7257,
+      "bounce": 0.3489,
+      "spread": 0.4656,
+      "upper_ratio": 0.4279,
+      "foot_stability": 0.5657
+    },
+    "raw_metrics": {
+      "kinetic_energy": 1.217,
+      "sharpness": 9.0424,
+      "vertical_bounce": 0.0529,
+      "spatial_spread": 0.6767,
+      "upper_body_ratio": 0.5825,
+      "foot_stability": 0.6441,
+      "mean_jerk": 512.65,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.1356,
+      0.3729,
+      0.6271,
+      0.8305
+    ],
+    "tags": [
+      "popping",
+      "sharp",
+      "crisp",
+      "robotic",
+      "hits",
+      "staccato",
+      "precise",
+      "isolations"
+    ],
+    "caption": "Pop dance clip (120 BPM): popping dance with sharp muscle hits, crisp robotic isolations, staccato freezes, and tight angular arm geometry. Kinematics: moderate-energy, very sharp crisp staccato accents, level poised glide, balanced medium stance, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_64_gWA_mWA1",
+    "index": 64,
+    "source_file": "gWA_sBM_cAll_d25_mWA1_ch02",
+    "genre_code": "gWA",
+    "genre_name": "Waack",
+    "music_id": "mWA1",
+    "dancer_id": "d25",
+    "native_bpm": 98.0,
+    "num_frames": 73,
+    "duration_sec": 2.4333,
+    "features": {
+      "energy": 0.273,
+      "sharpness": 0.5492,
+      "bounce": 0.3614,
+      "spread": 1.0,
+      "upper_ratio": 0.666,
+      "foot_stability": 0.5764
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8572,
+      "sharpness": 7.814,
+      "vertical_bounce": 0.0544,
+      "spatial_spread": 0.8123,
+      "upper_body_ratio": 0.6734,
+      "foot_stability": 0.6528,
+      "mean_jerk": 377.56,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.1528,
+      0.4583,
+      0.6806,
+      0.8056
+    ],
+    "tags": [
+      "waacking",
+      "expressive",
+      "dramatic",
+      "arms",
+      "theatrical",
+      "glamorous",
+      "sweeping",
+      "stylish"
+    ],
+    "caption": "Waack dance clip (98 BPM): waacking dance with dramatic sweeping overhead arm swings, glamorous theatrical poses, expressive chest lines, and crisp wrist snaps. Kinematics: low-energy relaxed chill, clean rhythmic accents, steady subtle groove, wide expansive arm and leg reach, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_65_gWA_mWA4",
+    "index": 65,
+    "source_file": "gWA_sBM_cAll_d26_mWA4_ch01",
+    "genre_code": "gWA",
+    "genre_name": "Waack",
+    "music_id": "mWA4",
+    "dancer_id": "d26",
+    "native_bpm": 122.0,
+    "num_frames": 59,
+    "duration_sec": 1.9667,
+    "features": {
+      "energy": 0.0937,
+      "sharpness": 0.6621,
+      "bounce": 0.0583,
+      "spread": 0.6146,
+      "upper_ratio": 1.0,
+      "foot_stability": 0.979
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.5969,
+      "sharpness": 8.5996,
+      "vertical_bounce": 0.0166,
+      "spatial_spread": 0.7092,
+      "upper_body_ratio": 0.8453,
+      "foot_stability": 0.9828,
+      "mean_jerk": 321.8,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.0862,
+      0.3621,
+      0.6034,
+      0.8448
+    ],
+    "tags": [
+      "waacking",
+      "expressive",
+      "dramatic",
+      "arms",
+      "theatrical",
+      "glamorous",
+      "sweeping",
+      "stylish"
+    ],
+    "caption": "Waack dance clip (122 BPM): waacking dance with dramatic sweeping overhead arm swings, glamorous theatrical poses, expressive chest lines, and crisp wrist snaps. Kinematics: low-energy relaxed chill, clean rhythmic accents, level poised glide, balanced medium stance, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_66_gWA_mWA2",
+    "index": 66,
+    "source_file": "gWA_sBM_cAll_d25_mWA2_ch02",
+    "genre_code": "gWA",
+    "genre_name": "Waack",
+    "music_id": "mWA2",
+    "dancer_id": "d25",
+    "native_bpm": 106.0,
+    "num_frames": 68,
+    "duration_sec": 2.2667,
+    "features": {
+      "energy": 0.2948,
+      "sharpness": 0.654,
+      "bounce": 0.1685,
+      "spread": 0.9713,
+      "upper_ratio": 0.7066,
+      "foot_stability": 0.5994
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.8889,
+      "sharpness": 8.5434,
+      "vertical_bounce": 0.0303,
+      "spatial_spread": 0.7872,
+      "upper_body_ratio": 0.6889,
+      "foot_stability": 0.6716,
+      "mean_jerk": 451.12,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.194,
+      0.4179,
+      0.7313
+    ],
+    "tags": [
+      "waacking",
+      "expressive",
+      "dramatic",
+      "arms",
+      "theatrical",
+      "glamorous",
+      "sweeping",
+      "stylish"
+    ],
+    "caption": "Waack dance clip (106 BPM): waacking dance with dramatic sweeping overhead arm swings, glamorous theatrical poses, expressive chest lines, and crisp wrist snaps. Kinematics: low-energy relaxed chill, clean rhythmic accents, level poised glide, wide expansive arm and leg reach, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_67_gWA_mWA1",
+    "index": 67,
+    "source_file": "gWA_sBM_cAll_d25_mWA1_ch01",
+    "genre_code": "gWA",
+    "genre_name": "Waack",
+    "music_id": "mWA1",
+    "dancer_id": "d25",
+    "native_bpm": 98.0,
+    "num_frames": 73,
+    "duration_sec": 2.4333,
+    "features": {
+      "energy": 0.3293,
+      "sharpness": 0.767,
+      "bounce": 0.3159,
+      "spread": 0.7369,
+      "upper_ratio": 0.5527,
+      "foot_stability": 0.6611
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.939,
+      "sharpness": 9.3295,
+      "vertical_bounce": 0.0487,
+      "spatial_spread": 0.736,
+      "upper_body_ratio": 0.6301,
+      "foot_stability": 0.7222,
+      "mean_jerk": 537.88,
+      "num_kinematic_beats": 5
+    },
+    "accent_phases": [
+      0.2083,
+      0.3611,
+      0.5556,
+      0.7361,
+      0.875
+    ],
+    "tags": [
+      "waacking",
+      "expressive",
+      "dramatic",
+      "arms",
+      "theatrical",
+      "glamorous",
+      "sweeping",
+      "stylish"
+    ],
+    "caption": "Waack dance clip (98 BPM): waacking dance with dramatic sweeping overhead arm swings, glamorous theatrical poses, expressive chest lines, and crisp wrist snaps. Kinematics: low-energy relaxed chill, very sharp crisp staccato accents, level poised glide, wide expansive arm and leg reach, balanced full-body coordination."
+  },
+  {
+    "clip_id": "clip_68_gWA_mWA4",
+    "index": 68,
+    "source_file": "gWA_sBM_cAll_d26_mWA4_ch02",
+    "genre_code": "gWA",
+    "genre_name": "Waack",
+    "music_id": "mWA4",
+    "dancer_id": "d26",
+    "native_bpm": 122.0,
+    "num_frames": 59,
+    "duration_sec": 1.9667,
+    "features": {
+      "energy": 0.2211,
+      "sharpness": 0.8545,
+      "bounce": 0.0038,
+      "spread": 1.0,
+      "upper_ratio": 1.0,
+      "foot_stability": 1.0
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.7818,
+      "sharpness": 9.9383,
+      "vertical_bounce": 0.0098,
+      "spatial_spread": 0.8234,
+      "upper_body_ratio": 0.8398,
+      "foot_stability": 1.0,
+      "mean_jerk": 530.19,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2759,
+      0.5172,
+      0.7759
+    ],
+    "tags": [
+      "waacking",
+      "expressive",
+      "dramatic",
+      "arms",
+      "theatrical",
+      "glamorous",
+      "sweeping",
+      "stylish"
+    ],
+    "caption": "Waack dance clip (122 BPM): waacking dance with dramatic sweeping overhead arm swings, glamorous theatrical poses, expressive chest lines, and crisp wrist snaps. Kinematics: low-energy relaxed chill, very sharp crisp staccato accents, level poised glide, wide expansive arm and leg reach, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_69_gWA_mWA5",
+    "index": 69,
+    "source_file": "gWA_sBM_cAll_d26_mWA5_ch01",
+    "genre_code": "gWA",
+    "genre_name": "Waack",
+    "music_id": "mWA5",
+    "dancer_id": "d26",
+    "native_bpm": 130.0,
+    "num_frames": 55,
+    "duration_sec": 1.8333,
+    "features": {
+      "energy": 0.157,
+      "sharpness": 0.9001,
+      "bounce": 0.0315,
+      "spread": 0.7408,
+      "upper_ratio": 1.0,
+      "foot_stability": 0.9322
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.6888,
+      "sharpness": 10.2553,
+      "vertical_bounce": 0.0132,
+      "spatial_spread": 0.7368,
+      "upper_body_ratio": 0.8116,
+      "foot_stability": 0.9444,
+      "mean_jerk": 810.15,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.1111,
+      0.2778,
+      0.5185,
+      0.7593
+    ],
+    "tags": [
+      "waacking",
+      "expressive",
+      "dramatic",
+      "arms",
+      "theatrical",
+      "glamorous",
+      "sweeping",
+      "stylish"
+    ],
+    "caption": "Waack dance clip (130 BPM): waacking dance with dramatic sweeping overhead arm swings, glamorous theatrical poses, expressive chest lines, and crisp wrist snaps. Kinematics: low-energy relaxed chill, very sharp crisp staccato accents, level poised glide, wide expansive arm and leg reach, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_70_gWA_mWA3",
+    "index": 70,
+    "source_file": "gWA_sBM_cAll_d25_mWA3_ch01",
+    "genre_code": "gWA",
+    "genre_name": "Waack",
+    "music_id": "mWA3",
+    "dancer_id": "d25",
+    "native_bpm": 114.0,
+    "num_frames": 63,
+    "duration_sec": 2.1,
+    "features": {
+      "energy": 0.3176,
+      "sharpness": 0.926,
+      "bounce": 0.2302,
+      "spread": 1.0,
+      "upper_ratio": 0.7323,
+      "foot_stability": 0.7835
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.9221,
+      "sharpness": 10.4353,
+      "vertical_bounce": 0.038,
+      "spatial_spread": 0.7944,
+      "upper_body_ratio": 0.6987,
+      "foot_stability": 0.8226,
+      "mean_jerk": 443.22,
+      "num_kinematic_beats": 3
+    },
+    "accent_phases": [
+      0.2258,
+      0.4677,
+      0.7258
+    ],
+    "tags": [
+      "waacking",
+      "expressive",
+      "dramatic",
+      "arms",
+      "theatrical",
+      "glamorous",
+      "sweeping",
+      "stylish"
+    ],
+    "caption": "Waack dance clip (114 BPM): waacking dance with dramatic sweeping overhead arm swings, glamorous theatrical poses, expressive chest lines, and crisp wrist snaps. Kinematics: low-energy relaxed chill, very sharp crisp staccato accents, level poised glide, wide expansive arm and leg reach, arm-focused upper-body expression."
+  },
+  {
+    "clip_id": "clip_71_gWA_mWA5",
+    "index": 71,
+    "source_file": "gWA_sBM_cAll_d26_mWA5_ch02",
+    "genre_code": "gWA",
+    "genre_name": "Waack",
+    "music_id": "mWA5",
+    "dancer_id": "d26",
+    "native_bpm": 130.0,
+    "num_frames": 55,
+    "duration_sec": 1.8333,
+    "features": {
+      "energy": 0.3417,
+      "sharpness": 1.0,
+      "bounce": 0.134,
+      "spread": 0.7075,
+      "upper_ratio": 0.8133,
+      "foot_stability": 0.7515
+    },
+    "raw_metrics": {
+      "kinetic_energy": 0.957,
+      "sharpness": 10.9638,
+      "vertical_bounce": 0.026,
+      "spatial_spread": 0.7296,
+      "upper_body_ratio": 0.7297,
+      "foot_stability": 0.7963,
+      "mean_jerk": 688.81,
+      "num_kinematic_beats": 4
+    },
+    "accent_phases": [
+      0.2037,
+      0.463,
+      0.7778,
+      0.9259
+    ],
+    "tags": [
+      "waacking",
+      "expressive",
+      "dramatic",
+      "arms",
+      "theatrical",
+      "glamorous",
+      "sweeping",
+      "stylish"
+    ],
+    "caption": "Waack dance clip (130 BPM): waacking dance with dramatic sweeping overhead arm swings, glamorous theatrical poses, expressive chest lines, and crisp wrist snaps. Kinematics: low-energy relaxed chill, very sharp crisp staccato accents, level poised glide, wide expansive arm and leg reach, arm-focused upper-body expression."
+  }
+]

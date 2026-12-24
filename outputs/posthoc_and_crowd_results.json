@@ -1,0 +1,345 @@
+{
+  "posthoc_guardrail": {
+    "overall_base": {
+      "bas": {
+        "mean": 0.559,
+        "std": 0.1081
+      },
+      "beat_hit_rate_100ms": {
+        "mean": 0.4842,
+        "std": 0.15
+      },
+      "transition_jerk_mean": {
+        "mean": 522.7825,
+        "std": 195.297
+      },
+      "foot_sliding_cm_s": {
+        "mean": 49.43,
+        "std": 25.5192
+      },
+      "pfc_score": {
+        "mean": 2.6705,
+        "std": 1.6629
+      },
+      "genre_match_rate": {
+        "mean": 0.9881,
+        "std": 0.0395
+      },
+      "clip_diversity": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "overall_plus": {
+      "bas": {
+        "mean": 0.5547,
+        "std": 0.1054
+      },
+      "beat_hit_rate_100ms": {
+        "mean": 0.4739,
+        "std": 0.1372
+      },
+      "transition_jerk_mean": {
+        "mean": 375.1508,
+        "std": 131.209
+      },
+      "foot_sliding_cm_s": {
+        "mean": 49.7883,
+        "std": 26.0835
+      },
+      "pfc_score": {
+        "mean": 2.1269,
+        "std": 1.1747
+      },
+      "genre_match_rate": {
+        "mean": 0.9881,
+        "std": 0.0395
+      },
+      "clip_diversity": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "per_case": {
+      "case01_po1_sharp": {
+        "instruction": "sharper on the beat",
+        "bpm": 89.1,
+        "is_converged_failure": false,
+        "base_bas": 0.708,
+        "plus_bas": 0.696,
+        "base_trjerk": 640.17,
+        "plus_trjerk": 318.23,
+        "base_slide": 29.4,
+        "plus_slide": 28.29,
+        "base_pfc": 1.2401,
+        "plus_pfc": 0.8031,
+        "base_sharp": 6.9938,
+        "plus_sharp": 6.5628,
+        "base_offset_ms": 16.25,
+        "plus_offset_ms": 49.58,
+        "plus_gt_style": 1.0
+      },
+      "case02_lh4_lazy": {
+        "instruction": "lazy hip-hop",
+        "bpm": 117.5,
+        "is_converged_failure": false,
+        "base_bas": 0.4614,
+        "plus_bas": 0.4767,
+        "base_trjerk": 349.92,
+        "plus_trjerk": 362.63,
+        "base_slide": 85.6,
+        "plus_slide": 86.72,
+        "base_pfc": 2.8745,
+        "plus_pfc": 2.8924,
+        "base_sharp": 7.3033,
+        "plus_sharp": 7.3483,
+        "base_offset_ms": 31.83,
+        "plus_offset_ms": 38.63,
+        "plus_gt_style": 1.0
+      },
+      "case03_lo2_snappy": {
+        "instruction": "crisp snappy funky hits",
+        "bpm": 99.4,
+        "is_converged_failure": false,
+        "base_bas": 0.7483,
+        "plus_bas": 0.7268,
+        "base_trjerk": 600.37,
+        "plus_trjerk": 272.02,
+        "base_slide": 22.07,
+        "plus_slide": 22.63,
+        "base_pfc": 1.3954,
+        "plus_pfc": 0.8946,
+        "base_sharp": 7.706,
+        "plus_sharp": 6.8953,
+        "base_offset_ms": 5.34,
+        "plus_offset_ms": 13.03,
+        "plus_gt_style": 1.0
+      },
+      "case04_mh3_laidback": {
+        "instruction": "laid-back late-night groove",
+        "bpm": 112.3,
+        "is_converged_failure": false,
+        "base_bas": 0.4615,
+        "plus_bas": 0.4867,
+        "base_trjerk": 271.49,
+        "plus_trjerk": 279.24,
+        "base_slide": 75.08,
+        "plus_slide": 74.86,
+        "base_pfc": 2.0583,
+        "plus_pfc": 2.0125,
+        "base_sharp": 6.3561,
+        "plus_sharp": 6.3572,
+        "base_offset_ms": 52.74,
+        "plus_offset_ms": 43.02,
+        "plus_gt_style": 1.0
+      },
+      "case05_jb5_graceful": {
+        "instruction": "graceful floating lyrical flow",
+        "bpm": 129.2,
+        "is_converged_failure": true,
+        "base_bas": 0.5092,
+        "plus_bas": 0.5273,
+        "base_trjerk": 554.42,
+        "plus_trjerk": 596.22,
+        "base_slide": 45.76,
+        "plus_slide": 45.57,
+        "base_pfc": 2.918,
+        "plus_pfc": 2.8904,
+        "base_sharp": 9.7849,
+        "plus_sharp": 9.7434,
+        "base_offset_ms": 10.5,
+        "plus_offset_ms": 15.56,
+        "plus_gt_style": 1.0
+      },
+      "case06_kr2_explosive": {
+        "instruction": "explosive aggressive heavy impact",
+        "bpm": 99.4,
+        "is_converged_failure": false,
+        "base_bas": 0.5125,
+        "plus_bas": 0.4965,
+        "base_trjerk": 743.01,
+        "plus_trjerk": 378.25,
+        "base_slide": 27.4,
+        "plus_slide": 28.18,
+        "base_pfc": 3.2997,
+        "plus_pfc": 2.0821,
+        "base_sharp": 8.8408,
+        "plus_sharp": 7.8425,
+        "base_offset_ms": 11.93,
+        "plus_offset_ms": 4.61,
+        "plus_gt_style": 1.0
+      },
+      "case07_ho5_upbeat": {
+        "instruction": "fast upbeat club footwork",
+        "bpm": 107.7,
+        "is_converged_failure": true,
+        "base_bas": 0.5136,
+        "plus_bas": 0.517,
+        "base_trjerk": 339.5,
+        "plus_trjerk": 246.84,
+        "base_slide": 47.87,
+        "plus_slide": 46.37,
+        "base_pfc": 1.8526,
+        "plus_pfc": 1.7029,
+        "base_sharp": 6.2772,
+        "plus_sharp": 6.0341,
+        "base_offset_ms": 15.05,
+        "plus_offset_ms": 20.26,
+        "plus_gt_style": 1.0
+      },
+      "case08_wa0_theatrical": {
+        "instruction": "dramatic theatrical anime idol arms",
+        "bpm": 80.8,
+        "is_converged_failure": false,
+        "base_bas": 0.6505,
+        "plus_bas": 0.6339,
+        "base_trjerk": 299.86,
+        "plus_trjerk": 248.39,
+        "base_slide": 26.52,
+        "plus_slide": 26.51,
+        "base_pfc": 0.6987,
+        "plus_pfc": 0.6707,
+        "base_sharp": 6.7576,
+        "plus_sharp": 6.7568,
+        "base_offset_ms": 16.15,
+        "plus_offset_ms": 19.65,
+        "plus_gt_style": 1.0
+      },
+      "case09_br0_athletic": {
+        "instruction": "energetic rhythmic street swagger",
+        "bpm": 107.7,
+        "is_converged_failure": false,
+        "base_bas": 0.5432,
+        "plus_bas": 0.5836,
+        "base_trjerk": 900.78,
+        "plus_trjerk": 459.52,
+        "base_slide": 57.91,
+        "plus_slide": 61.49,
+        "base_pfc": 7.1028,
+        "plus_pfc": 3.9511,
+        "base_sharp": 9.5065,
+        "plus_sharp": 8.5735,
+        "base_offset_ms": -1.81,
+        "plus_offset_ms": 22.45,
+        "plus_gt_style": 1.0
+      },
+      "case10_js3_sleek": {
+        "instruction": "sleek smooth stage waves",
+        "bpm": 112.3,
+        "is_converged_failure": false,
+        "base_bas": 0.5551,
+        "plus_bas": 0.5341,
+        "base_trjerk": 311.02,
+        "plus_trjerk": 311.13,
+        "base_slide": 43.55,
+        "plus_slide": 42.91,
+        "base_pfc": 1.7665,
+        "plus_pfc": 1.789,
+        "base_sharp": 7.6964,
+        "plus_sharp": 7.755,
+        "base_offset_ms": 40.24,
+        "plus_offset_ms": 35.43,
+        "plus_gt_style": 1.0
+      },
+      "case11_lh4_sharp_contrast": {
+        "instruction": "sharper on the beat",
+        "bpm": 117.5,
+        "is_converged_failure": false,
+        "base_bas": 0.6725,
+        "plus_bas": 0.649,
+        "base_trjerk": 650.69,
+        "plus_trjerk": 353.74,
+        "base_slide": 27.16,
+        "plus_slide": 27.22,
+        "base_pfc": 2.3031,
+        "plus_pfc": 1.3177,
+        "base_sharp": 8.4127,
+        "plus_sharp": 7.7672,
+        "base_offset_ms": 23.49,
+        "plus_offset_ms": 31.9,
+        "plus_gt_style": 1.0
+      },
+      "case12_ho5_conflict_stress": {
+        "instruction": "slow dreamy floating ballet",
+        "bpm": 107.7,
+        "is_converged_failure": true,
+        "base_bas": 0.3718,
+        "plus_bas": 0.329,
+        "base_trjerk": 612.16,
+        "plus_trjerk": 675.6,
+        "base_slide": 104.84,
+        "plus_slide": 106.71,
+        "base_pfc": 4.5363,
+        "plus_pfc": 4.5161,
+        "base_sharp": 9.5147,
+        "plus_sharp": 9.6024,
+        "base_offset_ms": 53.49,
+        "plus_offset_ms": 68.15,
+        "plus_gt_style": 0.8571
+      }
+    }
+  },
+  "crowd_reaction_benchmark": {
+    "track": "mLH4",
+    "bpm": 117.5,
+    "fixed_crowd": {
+      "num_agents": 10,
+      "pairwise_3d_pose_dist_m": 0.2546,
+      "pairwise_clip_jaccard_dissim": 0.9761,
+      "unique_clips_used_across_crowd": 63,
+      "mean_bas": 0.4314,
+      "mean_trjerk": 911.93,
+      "mean_slide_cm_s": 46.38,
+      "mean_pfc": 2.938,
+      "cpu_ms_per_agent": 37.1
+    },
+    "beat_only_crowd": {
+      "num_agents": 10,
+      "pairwise_3d_pose_dist_m": 0.1525,
+      "pairwise_clip_jaccard_dissim": 0.46,
+      "unique_clips_used_across_crowd": 16,
+      "mean_bas": 0.5395,
+      "mean_trjerk": 435.97,
+      "mean_slide_cm_s": 52.64,
+      "mean_pfc": 2.585,
+      "cpu_ms_per_agent": 179.3
+    },
+    "stylemmd_crowd": {
+      "num_agents": 10,
+      "pairwise_3d_pose_dist_m": 0.2286,
+      "pairwise_clip_jaccard_dissim": 0.8292,
+      "unique_clips_used_across_crowd": 34,
+      "mean_bas": 0.5868,
+      "mean_trjerk": 388.32,
+      "mean_slide_cm_s": 44.32,
+      "mean_pfc": 2.156,
+      "cpu_ms_per_agent": 235.6
+    },
+    "amortized_scaling": {
+      "1": {
+        "total_llm_tokens": 1242,
+        "total_api_cost_usd": 0.00542,
+        "cost_per_agent_usd": 0.005417,
+        "total_cpu_time_sec": 0.24
+      },
+      "10": {
+        "total_llm_tokens": 6210,
+        "total_api_cost_usd": 0.02708,
+        "cost_per_agent_usd": 0.002708,
+        "total_cpu_time_sec": 2.36
+      },
+      "50": {
+        "total_llm_tokens": 6210,
+        "total_api_cost_usd": 0.02708,
+        "cost_per_agent_usd": 0.000542,
+        "total_cpu_time_sec": 11.78
+      },
+      "100": {
+        "total_llm_tokens": 6210,
+        "total_api_cost_usd": 0.02708,
+        "cost_per_agent_usd": 0.000271,
+        "total_cpu_time_sec": 23.56
+      }
+    }
+  }
+}
